@@ -1,0 +1,1500 @@
+1756297243: mosquitto version 2.0.22 starting
+1756297243: Config loaded from /mosquitto/config/mosquitto.conf.
+1756297243: Opening ipv4 listen socket on port 1883.
+1756297243: Opening ipv6 listen socket on port 1883.
+1756297243: mosquitto version 2.0.22 running
+1756297299: New connection from 172.22.0.1:59472 on port 1883.
+1756297299: New client connected from 172.22.0.1:59472 as auto-36FACA4F-4C74-553C-3232-F48D0042C57B (p2, c1, k60).
+1756297367: Client auto-36FACA4F-4C74-553C-3232-F48D0042C57B closed its connection.
+1756297371: New connection from 172.22.0.1:43868 on port 1883.
+1756297371: New client connected from 172.22.0.1:43868 as auto-32590FD3-5543-DB6F-FDDF-9E7B1DA92B3A (p2, c1, k60).
+1756297388: New connection from 172.22.0.1:49372 on port 1883.
+1756297388: New client connected from 172.22.0.1:49372 as auto-5788A668-0BC2-F86F-7293-222CC58F1136 (p2, c1, k60).
+1756297389: Client auto-5788A668-0BC2-F86F-7293-222CC58F1136 disconnected.
+1756297576: Client auto-32590FD3-5543-DB6F-FDDF-9E7B1DA92B3A closed its connection.
+1756297584: New connection from 172.22.0.1:48012 on port 1883.
+1756297584: New client connected from 172.22.0.1:48012 as auto-239C3D81-0B13-8237-9DE2-34544C8B3F95 (p2, c1, k60).
+1756297600: New connection from 172.22.0.1:36732 on port 1883.
+1756297600: New client connected from 172.22.0.1:36732 as auto-1A7C912E-DBA6-237C-5F1D-59AF7C68FB84 (p2, c1, k60).
+1756297637: Client auto-1A7C912E-DBA6-237C-5F1D-59AF7C68FB84 disconnected.
+1756298572: mosquitto version 2.0.22 terminating
+1756298572: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756415333: mosquitto version 2.0.22 starting
+1756415333: Config loaded from /mosquitto/config/mosquitto.conf.
+1756415333: Opening ipv4 listen socket on port 1883.
+1756415333: Opening ipv6 listen socket on port 1883.
+1756415333: Opening websockets listen socket on port 9001.
+1756415333: mosquitto version 2.0.22 running
+1756415334: New connection from 172.22.0.7:36501 on port 1883.
+1756415334: New client connected from 172.22.0.7:36501 as auto-35BD5953-A6E2-064F-985C-011E407A07DF (p2, c1, k60).
+1756415348: Client auto-35BD5953-A6E2-064F-985C-011E407A07DF disconnected.
+1756415349: New connection from 172.22.0.6:49629 on port 1883.
+1756415349: New client connected from 172.22.0.6:49629 as auto-FAA0A02D-3C8A-4E0E-6455-35075DA3DDA2 (p2, c1, k60).
+1756415364: Client auto-FAA0A02D-3C8A-4E0E-6455-35075DA3DDA2 disconnected.
+1756415364: New connection from 172.22.0.6:47135 on port 1883.
+1756415364: New client connected from 172.22.0.6:47135 as auto-193F0264-1F83-E08C-1929-FCE0FE2512CD (p2, c1, k60).
+1756415379: Client auto-193F0264-1F83-E08C-1929-FCE0FE2512CD disconnected.
+1756415379: New connection from 172.22.0.6:46481 on port 1883.
+1756415379: New client connected from 172.22.0.6:46481 as auto-F7E697B2-9D91-E1FF-FA7D-0DA5A639E6E2 (p2, c1, k60).
+1756415394: Client auto-F7E697B2-9D91-E1FF-FA7D-0DA5A639E6E2 disconnected.
+1756415394: New connection from 172.22.0.6:60941 on port 1883.
+1756415394: New client connected from 172.22.0.6:60941 as auto-A3C338F7-2919-98F5-8FA8-BA8A9EB76043 (p2, c1, k60).
+1756415408: Client auto-A3C338F7-2919-98F5-8FA8-BA8A9EB76043 disconnected.
+1756415409: New connection from 172.22.0.6:51677 on port 1883.
+1756415409: New client connected from 172.22.0.6:51677 as auto-665C0161-2F2A-C4FA-E15A-455917EAEBF8 (p2, c1, k60).
+1756415423: Client auto-665C0161-2F2A-C4FA-E15A-455917EAEBF8 disconnected.
+1756415424: New connection from 172.22.0.6:59831 on port 1883.
+1756415424: New client connected from 172.22.0.6:59831 as auto-112D819E-DDE3-C9AB-0F5A-D3699B962FBC (p2, c1, k60).
+1756415438: Client auto-112D819E-DDE3-C9AB-0F5A-D3699B962FBC disconnected.
+1756415439: New connection from 172.22.0.6:49019 on port 1883.
+1756415439: New client connected from 172.22.0.6:49019 as auto-5F11C21A-F2B9-0CEC-2DE7-ED70826704EE (p2, c1, k60).
+1756415453: Client auto-5F11C21A-F2B9-0CEC-2DE7-ED70826704EE disconnected.
+1756415454: New connection from 172.22.0.6:37995 on port 1883.
+1756415454: New client connected from 172.22.0.6:37995 as auto-92C5BFE3-294B-4D27-B36A-418EF32C96EB (p2, c1, k60).
+1756415468: Client auto-92C5BFE3-294B-4D27-B36A-418EF32C96EB disconnected.
+1756415469: New connection from 172.22.0.6:37647 on port 1883.
+1756415469: New client connected from 172.22.0.6:37647 as auto-C1FFEB8E-6BC0-6B2B-7A1B-3D4615377363 (p2, c1, k60).
+1756415483: Client auto-C1FFEB8E-6BC0-6B2B-7A1B-3D4615377363 disconnected.
+1756415484: New connection from 172.22.0.6:33677 on port 1883.
+1756415484: New client connected from 172.22.0.6:33677 as auto-28A575D6-0FA4-113A-8DFB-C593DE720982 (p2, c1, k60).
+1756415498: Client auto-28A575D6-0FA4-113A-8DFB-C593DE720982 disconnected.
+1756415498: New connection from 172.22.0.6:57411 on port 1883.
+1756415498: New client connected from 172.22.0.6:57411 as auto-307217B5-79EA-2BA9-C6C5-F6706777EE05 (p2, c1, k60).
+1756415513: Client auto-307217B5-79EA-2BA9-C6C5-F6706777EE05 disconnected.
+1756415513: New connection from 172.22.0.6:45741 on port 1883.
+1756415513: New client connected from 172.22.0.6:45741 as auto-E0F881EE-B951-455B-80C2-2DAAAFEAD783 (p2, c1, k60).
+1756415528: Client auto-E0F881EE-B951-455B-80C2-2DAAAFEAD783 disconnected.
+1756415528: New connection from 172.22.0.6:55195 on port 1883.
+1756415528: New client connected from 172.22.0.6:55195 as auto-036E590B-E8E5-DD55-5C09-5387AFD70741 (p2, c1, k60).
+1756415542: Client auto-036E590B-E8E5-DD55-5C09-5387AFD70741 disconnected.
+1756415543: New connection from 172.22.0.6:54409 on port 1883.
+1756415543: New client connected from 172.22.0.6:54409 as auto-3BECB207-8908-128C-B42F-5937D32C03C9 (p2, c1, k60).
+1756415557: Client auto-3BECB207-8908-128C-B42F-5937D32C03C9 disconnected.
+1756415558: New connection from 172.22.0.6:39015 on port 1883.
+1756415558: New client connected from 172.22.0.6:39015 as auto-179EC22F-C5E3-69C5-2124-2E4C11B3840D (p2, c1, k60).
+1756415572: Client auto-179EC22F-C5E3-69C5-2124-2E4C11B3840D disconnected.
+1756415573: New connection from 172.22.0.6:51343 on port 1883.
+1756415573: New client connected from 172.22.0.6:51343 as auto-78B70922-7D81-1B5E-8E88-C17981FDD68C (p2, c1, k60).
+1756415587: Client auto-78B70922-7D81-1B5E-8E88-C17981FDD68C disconnected.
+1756415588: New connection from 172.22.0.6:44629 on port 1883.
+1756415588: New client connected from 172.22.0.6:44629 as auto-74C30B35-EF2C-13A2-F968-CAD2DD315A6C (p2, c1, k60).
+1756415602: Client auto-74C30B35-EF2C-13A2-F968-CAD2DD315A6C disconnected.
+1756415604: New connection from 172.22.0.6:35067 on port 1883.
+1756415604: New client connected from 172.22.0.6:35067 as auto-E0126365-4677-2999-9DF8-D7540012B129 (p2, c1, k60).
+1756415618: Client auto-E0126365-4677-2999-9DF8-D7540012B129 disconnected.
+1756415619: New connection from 172.22.0.6:57471 on port 1883.
+1756415619: New client connected from 172.22.0.6:57471 as auto-3EA212FC-6984-C04F-D0B4-00DDA1AEBA22 (p2, c1, k60).
+1756415634: Client auto-3EA212FC-6984-C04F-D0B4-00DDA1AEBA22 disconnected.
+1756415634: New connection from 172.22.0.6:48713 on port 1883.
+1756415634: New client connected from 172.22.0.6:48713 as auto-B299ECF7-0D7B-28B2-20B7-69961456F51D (p2, c1, k60).
+1756415648: Client auto-B299ECF7-0D7B-28B2-20B7-69961456F51D disconnected.
+1756415649: New connection from 172.22.0.6:43353 on port 1883.
+1756415649: New client connected from 172.22.0.6:43353 as auto-16118D50-101C-2242-1D8D-897BCC305B7C (p2, c1, k60).
+1756415663: Client auto-16118D50-101C-2242-1D8D-897BCC305B7C disconnected.
+1756415664: New connection from 172.22.0.6:47015 on port 1883.
+1756415664: New client connected from 172.22.0.6:47015 as auto-199F5C83-32B0-8819-593E-B47D55C0B772 (p2, c1, k60).
+1756415678: Client auto-199F5C83-32B0-8819-593E-B47D55C0B772 disconnected.
+1756415679: New connection from 172.22.0.6:51735 on port 1883.
+1756415679: New client connected from 172.22.0.6:51735 as auto-DFAAA6BB-8322-8710-90C5-409B7CDF52CD (p2, c1, k60).
+1756415694: Client auto-DFAAA6BB-8322-8710-90C5-409B7CDF52CD disconnected.
+1756415695: New connection from 172.22.0.6:54201 on port 1883.
+1756415695: New client connected from 172.22.0.6:54201 as auto-A2882C3B-9359-F674-AF31-2D9261BE202E (p2, c1, k60).
+1756415709: Client auto-A2882C3B-9359-F674-AF31-2D9261BE202E disconnected.
+1756415709: New connection from 172.22.0.6:40391 on port 1883.
+1756415709: New client connected from 172.22.0.6:40391 as auto-5A99A0D0-6004-FFA6-6DFA-C928C7A6DB33 (p2, c1, k60).
+1756415724: Client auto-5A99A0D0-6004-FFA6-6DFA-C928C7A6DB33 disconnected.
+1756416013: mosquitto version 2.0.22 terminating
+1756416013: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756416044: mosquitto version 2.0.22 starting
+1756416044: Config loaded from /mosquitto/config/mosquitto.conf.
+1756416044: Opening ipv4 listen socket on port 1883.
+1756416044: Opening ipv6 listen socket on port 1883.
+1756416044: Opening websockets listen socket on port 9001.
+1756416044: mosquitto version 2.0.22 running
+1756416046: New connection from 172.22.0.5:43017 on port 1883.
+1756416046: New client connected from 172.22.0.5:43017 as auto-BE310315-96A7-5095-4792-A2A346FDB89D (p2, c1, k60).
+1756416046: New connection from 172.22.0.6:35863 on port 1883.
+1756416046: New client connected from 172.22.0.6:35863 as auto-4DD1E045-0215-B0B0-C698-F7F96D6266BC (p2, c1, k60).
+1756416060: Client auto-BE310315-96A7-5095-4792-A2A346FDB89D disconnected.
+1756416061: New connection from 172.22.0.5:43861 on port 1883.
+1756416061: New client connected from 172.22.0.5:43861 as auto-EC88495A-CA40-6567-B662-4ED2B1ED61A1 (p2, c1, k60).
+1756416075: Client auto-EC88495A-CA40-6567-B662-4ED2B1ED61A1 disconnected.
+1756416076: New connection from 172.22.0.5:41207 on port 1883.
+1756416076: New client connected from 172.22.0.5:41207 as auto-ACA9445C-D24E-96F8-F2E3-EB993CE086C2 (p2, c1, k60).
+1756416091: Client auto-ACA9445C-D24E-96F8-F2E3-EB993CE086C2 disconnected.
+1756416091: New connection from 172.22.0.5:57671 on port 1883.
+1756416091: New client connected from 172.22.0.5:57671 as auto-D39AA1A0-D2B2-7066-6BBC-AFFA1A1007A2 (p2, c1, k60).
+1756416105: Client auto-D39AA1A0-D2B2-7066-6BBC-AFFA1A1007A2 disconnected.
+1756416106: New connection from 172.22.0.5:45773 on port 1883.
+1756416106: New client connected from 172.22.0.5:45773 as auto-5E84F054-08B2-AF14-901F-55346571EAE6 (p2, c1, k60).
+1756416116: Client auto-4DD1E045-0215-B0B0-C698-F7F96D6266BC closed its connection.
+1756416120: Client auto-5E84F054-08B2-AF14-901F-55346571EAE6 disconnected.
+1756416435: New connection from 172.22.0.5:36277 on port 1883.
+1756416435: New client connected from 172.22.0.5:36277 as auto-BC75B7E7-F942-17DB-24F3-6EDB81CC55B4 (p2, c1, k60).
+1756416435: New connection from 172.22.0.6:36181 on port 1883.
+1756416435: New client connected from 172.22.0.6:36181 as auto-2263FDD9-B967-0D9A-5F4F-C5D45AB96CB2 (p2, c1, k60).
+1756416449: Client auto-BC75B7E7-F942-17DB-24F3-6EDB81CC55B4 disconnected.
+1756416450: New connection from 172.22.0.5:57199 on port 1883.
+1756416450: New client connected from 172.22.0.5:57199 as auto-B763C912-8A10-4E32-4165-67E88E3CB2B7 (p2, c1, k60).
+1756416460: Client auto-2263FDD9-B967-0D9A-5F4F-C5D45AB96CB2 closed its connection.
+1756416460: Client auto-B763C912-8A10-4E32-4165-67E88E3CB2B7 closed its connection.
+1756416461: mosquitto version 2.0.22 terminating
+1756416461: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756417180: mosquitto version 2.0.22 starting
+1756417180: Config loaded from /mosquitto/config/mosquitto.conf.
+1756417180: Opening ipv4 listen socket on port 1883.
+1756417180: Opening ipv6 listen socket on port 1883.
+1756417180: Opening websockets listen socket on port 9001.
+1756417180: mosquitto version 2.0.22 running
+1756417181: New connection from 172.22.0.5:46167 on port 1883.
+1756417181: New client connected from 172.22.0.5:46167 as auto-F2E52BFA-0F44-7CA4-0F71-A15F4D442C7A (p2, c1, k60).
+1756417181: New connection from 172.22.0.6:46475 on port 1883.
+1756417181: New client connected from 172.22.0.6:46475 as auto-C6F3B065-821E-251F-9B65-9A9743D1E57F (p2, c1, k60).
+1756417195: Client auto-F2E52BFA-0F44-7CA4-0F71-A15F4D442C7A disconnected.
+1756417196: New connection from 172.22.0.5:57703 on port 1883.
+1756417196: New client connected from 172.22.0.5:57703 as auto-DCF5734B-ABEF-0E33-E08B-B95506A287D3 (p2, c1, k60).
+1756417210: Client auto-DCF5734B-ABEF-0E33-E08B-B95506A287D3 disconnected.
+1756417211: New connection from 172.22.0.5:53547 on port 1883.
+1756417211: New client connected from 172.22.0.5:53547 as auto-C0A80D4A-C574-2447-F707-D081FE5B7E8F (p2, c1, k60).
+1756417225: Client auto-C0A80D4A-C574-2447-F707-D081FE5B7E8F disconnected.
+1756417226: Client auto-C6F3B065-821E-251F-9B65-9A9743D1E57F closed its connection.
+1756417226: New connection from 172.22.0.5:34637 on port 1883.
+1756417226: New client connected from 172.22.0.5:34637 as auto-6400B36A-13C2-8996-F352-1F205A918472 (p2, c1, k60).
+1756417241: Client auto-6400B36A-13C2-8996-F352-1F205A918472 disconnected.
+1756417241: New connection from 172.22.0.5:45245 on port 1883.
+1756417241: New client connected from 172.22.0.5:45245 as auto-EAEF821A-59E1-1ACA-37CA-DBEE515654F0 (p2, c1, k60).
+1756417256: Client auto-EAEF821A-59E1-1ACA-37CA-DBEE515654F0 disconnected.
+1756417256: New connection from 172.22.0.5:57123 on port 1883.
+1756417256: New client connected from 172.22.0.5:57123 as auto-B9088C89-69E8-0F20-C475-C97194119490 (p2, c1, k60).
+1756417270: Client auto-B9088C89-69E8-0F20-C475-C97194119490 disconnected.
+1756417271: New connection from 172.22.0.5:37651 on port 1883.
+1756417271: New client connected from 172.22.0.5:37651 as auto-A555EE69-69FF-34A1-C695-AA29E377AC4E (p2, c1, k60).
+1756417285: Client auto-A555EE69-69FF-34A1-C695-AA29E377AC4E disconnected.
+1756417286: New connection from 172.22.0.5:40713 on port 1883.
+1756417286: New client connected from 172.22.0.5:40713 as auto-83078AE5-2E53-1D53-3FA4-06D9F266B56C (p2, c1, k60).
+1756417300: Client auto-83078AE5-2E53-1D53-3FA4-06D9F266B56C disconnected.
+1756417300: mosquitto version 2.0.22 terminating
+1756417300: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756417624: mosquitto version 2.0.22 starting
+1756417624: Config loaded from /mosquitto/config/mosquitto.conf.
+1756417624: Opening ipv4 listen socket on port 1883.
+1756417624: Opening ipv6 listen socket on port 1883.
+1756417624: Opening websockets listen socket on port 9001.
+1756417624: mosquitto version 2.0.22 running
+1756417624: New connection from 172.22.0.5:55991 on port 1883.
+1756417624: New client connected from 172.22.0.5:55991 as auto-79C3C89E-D5B7-11D6-02D9-FFD70C5740D3 (p2, c1, k60).
+1756417624: New connection from 172.22.0.7:54859 on port 1883.
+1756417624: New client connected from 172.22.0.7:54859 as auto-7DECFD85-B959-1F5E-68D7-397E972D599B (p2, c1, k60).
+1756417638: Client auto-79C3C89E-D5B7-11D6-02D9-FFD70C5740D3 disconnected.
+1756417640: New connection from 172.22.0.5:58811 on port 1883.
+1756417640: New client connected from 172.22.0.5:58811 as auto-9D85A3DA-43A5-3158-E992-F03F51872EA9 (p2, c1, k60).
+1756417654: Client auto-9D85A3DA-43A5-3158-E992-F03F51872EA9 disconnected.
+1756417655: New connection from 172.22.0.5:60317 on port 1883.
+1756417655: New client connected from 172.22.0.5:60317 as auto-2B25A029-28D3-5E55-ED5C-B866FB0310AB (p2, c1, k60).
+1756417669: Client auto-2B25A029-28D3-5E55-ED5C-B866FB0310AB disconnected.
+1756417670: New connection from 172.22.0.5:49939 on port 1883.
+1756417670: New client connected from 172.22.0.5:49939 as auto-435D2264-C065-7652-9EC5-2203D900068F (p2, c1, k60).
+1756417684: Client auto-435D2264-C065-7652-9EC5-2203D900068F disconnected.
+1756417685: New connection from 172.22.0.5:45267 on port 1883.
+1756417685: New client connected from 172.22.0.5:45267 as auto-A89914FE-6997-CDE6-CF25-BA23481D21FC (p2, c1, k60).
+1756417699: Client auto-A89914FE-6997-CDE6-CF25-BA23481D21FC disconnected.
+1756417700: New connection from 172.22.0.5:45583 on port 1883.
+1756417700: New client connected from 172.22.0.5:45583 as auto-172B4BCA-A36D-37BB-9732-2432ED23392B (p2, c1, k60).
+1756417714: Client auto-172B4BCA-A36D-37BB-9732-2432ED23392B disconnected.
+1756417714: New connection from 172.22.0.5:46747 on port 1883.
+1756417714: New client connected from 172.22.0.5:46747 as auto-43F5497C-F99F-B6B1-05AB-7E1C434F872E (p2, c1, k60).
+1756417729: Client auto-43F5497C-F99F-B6B1-05AB-7E1C434F872E disconnected.
+1756417729: New connection from 172.22.0.5:50025 on port 1883.
+1756417729: New client connected from 172.22.0.5:50025 as auto-9D62D839-9BBA-4B57-1619-B444672B6CE7 (p2, c1, k60).
+1756417744: Client auto-9D62D839-9BBA-4B57-1619-B444672B6CE7 disconnected.
+1756417744: New connection from 172.22.0.5:47619 on port 1883.
+1756417744: New client connected from 172.22.0.5:47619 as auto-C0B28CB8-F7A1-6156-72E2-739146BBF6EB (p2, c1, k60).
+1756417758: Client auto-C0B28CB8-F7A1-6156-72E2-739146BBF6EB disconnected.
+1756417759: New connection from 172.22.0.5:60621 on port 1883.
+1756417759: New client connected from 172.22.0.5:60621 as auto-A9D07BA4-C90E-F7AE-935A-560773F3B5E8 (p2, c1, k60).
+1756417773: Client auto-A9D07BA4-C90E-F7AE-935A-560773F3B5E8 disconnected.
+1756417774: New connection from 172.22.0.5:50539 on port 1883.
+1756417774: New client connected from 172.22.0.5:50539 as auto-DB2338CD-D821-E0EA-45C8-C5EE25FC44C7 (p2, c1, k60).
+1756417788: Client auto-DB2338CD-D821-E0EA-45C8-C5EE25FC44C7 disconnected.
+1756417789: New connection from 172.22.0.5:43965 on port 1883.
+1756417789: New client connected from 172.22.0.5:43965 as auto-DE95E853-C6F3-E400-8D40-270044906D28 (p2, c1, k60).
+1756417803: Client auto-DE95E853-C6F3-E400-8D40-270044906D28 disconnected.
+1756417805: New connection from 172.22.0.5:51641 on port 1883.
+1756417805: New client connected from 172.22.0.5:51641 as auto-2AF4C721-D19D-17A0-2D4D-B80BE85B029E (p2, c1, k60).
+1756417819: Client auto-2AF4C721-D19D-17A0-2D4D-B80BE85B029E disconnected.
+1756419424: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756420400: Client auto-7DECFD85-B959-1F5E-68D7-397E972D599B closed its connection.
+1756421008: New connection from 172.22.0.5:52735 on port 1883.
+1756421008: New client connected from 172.22.0.5:52735 as auto-148A4526-0276-08C1-01AB-5A43B53CD529 (p2, c1, k60).
+1756421008: New connection from 172.22.0.4:45449 on port 1883.
+1756421008: New client connected from 172.22.0.4:45449 as auto-A1F54235-3C6A-7942-D1CD-E2CEF89FAC11 (p2, c1, k60).
+1756421022: Client auto-A1F54235-3C6A-7942-D1CD-E2CEF89FAC11 disconnected.
+1756421023: New connection from 172.22.0.4:55799 on port 1883.
+1756421023: New client connected from 172.22.0.4:55799 as auto-C415D715-6229-AA4B-CD9B-707D430AF6B4 (p2, c1, k60).
+1756421037: Client auto-C415D715-6229-AA4B-CD9B-707D430AF6B4 disconnected.
+1756421038: New connection from 172.22.0.4:42791 on port 1883.
+1756421038: New client connected from 172.22.0.4:42791 as auto-6704012B-A5EF-01A1-568A-787B392FD32D (p2, c1, k60).
+1756421052: Client auto-6704012B-A5EF-01A1-568A-787B392FD32D disconnected.
+1756421053: New connection from 172.22.0.4:53245 on port 1883.
+1756421053: New client connected from 172.22.0.4:53245 as auto-A224E4A9-9C5A-EC3F-0335-8BD8AD86C8D8 (p2, c1, k60).
+1756421067: Client auto-A224E4A9-9C5A-EC3F-0335-8BD8AD86C8D8 disconnected.
+1756421068: New connection from 172.22.0.4:56793 on port 1883.
+1756421068: New client connected from 172.22.0.4:56793 as auto-C5392FF6-C8CC-9851-324B-E1FCD2745CBD (p2, c1, k60).
+1756421082: Client auto-C5392FF6-C8CC-9851-324B-E1FCD2745CBD disconnected.
+1756421083: New connection from 172.22.0.4:46801 on port 1883.
+1756421083: New client connected from 172.22.0.4:46801 as auto-9D21C0FE-0EBA-0699-99EB-A4C7AC5E44CE (p2, c1, k60).
+1756421097: Client auto-9D21C0FE-0EBA-0699-99EB-A4C7AC5E44CE disconnected.
+1756421098: New connection from 172.22.0.4:40563 on port 1883.
+1756421098: New client connected from 172.22.0.4:40563 as auto-6465C90B-2C0E-94D6-4DC8-50C1C83EDA8B (p2, c1, k60).
+1756421112: Client auto-6465C90B-2C0E-94D6-4DC8-50C1C83EDA8B disconnected.
+1756421113: New connection from 172.22.0.4:52427 on port 1883.
+1756421113: New client connected from 172.22.0.4:52427 as auto-A046FE5D-C53B-CFDD-871E-F5245FC8EA77 (p2, c1, k60).
+1756421127: Client auto-A046FE5D-C53B-CFDD-871E-F5245FC8EA77 disconnected.
+1756421128: Client auto-148A4526-0276-08C1-01AB-5A43B53CD529 closed its connection.
+1756421128: New connection from 172.22.0.4:32915 on port 1883.
+1756421128: New client connected from 172.22.0.4:32915 as auto-13DF4609-77D1-C635-8A6E-24E94C446A3A (p2, c1, k60).
+1756421129: New connection from 172.22.0.5:45501 on port 1883.
+1756421129: New client connected from 172.22.0.5:45501 as auto-5EB1BB97-3944-C206-97F1-5EBEE83A1111 (p2, c1, k60).
+1756421142: Client auto-13DF4609-77D1-C635-8A6E-24E94C446A3A disconnected.
+1756421143: New connection from 172.22.0.4:37263 on port 1883.
+1756421143: New client connected from 172.22.0.4:37263 as auto-3FD90FA5-3F1E-2427-2222-6DF6CFD4EEDE (p2, c1, k60).
+1756421157: Client auto-3FD90FA5-3F1E-2427-2222-6DF6CFD4EEDE disconnected.
+1756421158: New connection from 172.22.0.4:37489 on port 1883.
+1756421158: New client connected from 172.22.0.4:37489 as auto-874E3358-28DF-E525-A39E-367FCA71F631 (p2, c1, k60).
+1756421172: Client auto-874E3358-28DF-E525-A39E-367FCA71F631 disconnected.
+1756421173: New connection from 172.22.0.4:51539 on port 1883.
+1756421173: New client connected from 172.22.0.4:51539 as auto-96E7658F-6567-3482-F54D-8AB429C70C74 (p2, c1, k60).
+1756421187: Client auto-96E7658F-6567-3482-F54D-8AB429C70C74 disconnected.
+1756421188: New connection from 172.22.0.4:39259 on port 1883.
+1756421188: New client connected from 172.22.0.4:39259 as auto-8ABD8C36-6205-8456-3127-BC29BF04BEE8 (p2, c1, k60).
+1756421202: Client auto-8ABD8C36-6205-8456-3127-BC29BF04BEE8 disconnected.
+1756421202: New connection from 172.22.0.4:54803 on port 1883.
+1756421202: New client connected from 172.22.0.4:54803 as auto-C6E70AE9-7E4C-6C9B-620D-33AF3E488375 (p2, c1, k60).
+1756421217: Client auto-C6E70AE9-7E4C-6C9B-620D-33AF3E488375 disconnected.
+1756421217: New connection from 172.22.0.4:51685 on port 1883.
+1756421217: New client connected from 172.22.0.4:51685 as auto-3FE67F22-41F0-1ACC-0B13-A90828465046 (p2, c1, k60).
+1756421225: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756421232: Client auto-3FE67F22-41F0-1ACC-0B13-A90828465046 disconnected.
+1756421232: New connection from 172.22.0.4:39895 on port 1883.
+1756421232: New client connected from 172.22.0.4:39895 as auto-EF7B830A-8C49-9404-2625-DBC3A409016C (p2, c1, k60).
+1756421246: Client auto-EF7B830A-8C49-9404-2625-DBC3A409016C disconnected.
+1756421247: New connection from 172.22.0.4:34403 on port 1883.
+1756421247: New client connected from 172.22.0.4:34403 as auto-591C1679-BFCE-807C-67B3-ED17B80437E1 (p2, c1, k60).
+1756421249: Client auto-5EB1BB97-3944-C206-97F1-5EBEE83A1111 closed its connection.
+1756421250: New connection from 172.22.0.5:47179 on port 1883.
+1756421250: New client connected from 172.22.0.5:47179 as auto-709B0EB8-B784-E1C0-48AE-C4C90976F16A (p2, c1, k60).
+1756421261: Client auto-591C1679-BFCE-807C-67B3-ED17B80437E1 disconnected.
+1756421262: New connection from 172.22.0.4:43625 on port 1883.
+1756421262: New client connected from 172.22.0.4:43625 as auto-CAD8175E-184B-EEC2-E590-2BBEBEE8EF9B (p2, c1, k60).
+1756421276: Client auto-CAD8175E-184B-EEC2-E590-2BBEBEE8EF9B disconnected.
+1756421277: New connection from 172.22.0.4:52263 on port 1883.
+1756421277: New client connected from 172.22.0.4:52263 as auto-6D534C64-9220-42BD-1AA8-D15EE06E8F92 (p2, c1, k60).
+1756421291: Client auto-6D534C64-9220-42BD-1AA8-D15EE06E8F92 disconnected.
+1756421292: New connection from 172.22.0.4:34699 on port 1883.
+1756421292: New client connected from 172.22.0.4:34699 as auto-C0CD8AC0-3029-F61C-A798-9D3972AD642A (p2, c1, k60).
+1756421306: Client auto-C0CD8AC0-3029-F61C-A798-9D3972AD642A disconnected.
+1756421307: New connection from 172.22.0.4:59627 on port 1883.
+1756421307: New client connected from 172.22.0.4:59627 as auto-B018AABD-43E4-DF00-F244-3398125CDFA6 (p2, c1, k60).
+1756421321: Client auto-B018AABD-43E4-DF00-F244-3398125CDFA6 disconnected.
+1756421322: New connection from 172.22.0.4:51853 on port 1883.
+1756421322: New client connected from 172.22.0.4:51853 as auto-9A697908-4ED9-E548-4AA3-6CB0CC886CBC (p2, c1, k60).
+1756421337: Client auto-9A697908-4ED9-E548-4AA3-6CB0CC886CBC disconnected.
+1756421337: New connection from 172.22.0.4:54881 on port 1883.
+1756421337: New client connected from 172.22.0.4:54881 as auto-6AF2255E-193E-FF4D-645B-F9A4D01AAC41 (p2, c1, k60).
+1756421352: Client auto-6AF2255E-193E-FF4D-645B-F9A4D01AAC41 disconnected.
+1756421352: New connection from 172.22.0.4:40973 on port 1883.
+1756421352: New client connected from 172.22.0.4:40973 as auto-235E24BF-C0A7-DB6A-4839-4B304FF34141 (p2, c1, k60).
+1756421367: Client auto-235E24BF-C0A7-DB6A-4839-4B304FF34141 disconnected.
+1756421367: New connection from 172.22.0.4:43217 on port 1883.
+1756421367: New client connected from 172.22.0.4:43217 as auto-6C60569F-432B-582D-12CD-E4781AC789CF (p2, c1, k60).
+1756421370: Client auto-709B0EB8-B784-E1C0-48AE-C4C90976F16A closed its connection.
+1756421371: New connection from 172.22.0.5:48839 on port 1883.
+1756421371: New client connected from 172.22.0.5:48839 as auto-CA76F53A-90E4-7381-5D11-C0B9E5E413EF (p2, c1, k60).
+1756421381: Client auto-6C60569F-432B-582D-12CD-E4781AC789CF disconnected.
+1756421382: New connection from 172.22.0.4:59319 on port 1883.
+1756421382: New client connected from 172.22.0.4:59319 as auto-19087EE6-0AE7-BC66-000C-6C38F6C0AF56 (p2, c1, k60).
+1756421396: Client auto-19087EE6-0AE7-BC66-000C-6C38F6C0AF56 disconnected.
+1756421397: New connection from 172.22.0.4:36687 on port 1883.
+1756421397: New client connected from 172.22.0.4:36687 as auto-851CFBF9-57B8-56E4-15FE-A13B0FC89F7D (p2, c1, k60).
+1756421411: Client auto-851CFBF9-57B8-56E4-15FE-A13B0FC89F7D disconnected.
+1756421412: New connection from 172.22.0.4:55745 on port 1883.
+1756421412: New client connected from 172.22.0.4:55745 as auto-57EDCCAE-50EC-6EF7-8BB0-326F32276440 (p2, c1, k60).
+1756421426: Client auto-57EDCCAE-50EC-6EF7-8BB0-326F32276440 disconnected.
+1756421427: New connection from 172.22.0.4:58641 on port 1883.
+1756421427: New client connected from 172.22.0.4:58641 as auto-C3306E1E-2B46-C66B-93E9-8DCD6A64FDA3 (p2, c1, k60).
+1756421441: Client auto-C3306E1E-2B46-C66B-93E9-8DCD6A64FDA3 disconnected.
+1756421441: New connection from 172.22.0.4:55929 on port 1883.
+1756421441: New client connected from 172.22.0.4:55929 as auto-ED916409-1F70-246F-885F-402E32BEFBFE (p2, c1, k60).
+1756421456: Client auto-ED916409-1F70-246F-885F-402E32BEFBFE disconnected.
+1756421456: New connection from 172.22.0.4:45939 on port 1883.
+1756421456: New client connected from 172.22.0.4:45939 as auto-B6A2F619-FA22-AB11-0F69-A9FEEB06B17E (p2, c1, k60).
+1756421470: Client auto-B6A2F619-FA22-AB11-0F69-A9FEEB06B17E disconnected.
+1756421471: New connection from 172.22.0.4:37105 on port 1883.
+1756421471: New client connected from 172.22.0.4:37105 as auto-6E252BD9-BE23-5654-D113-80C5B365BAEB (p2, c1, k60).
+1756421485: Client auto-6E252BD9-BE23-5654-D113-80C5B365BAEB disconnected.
+1756421486: New connection from 172.22.0.4:56953 on port 1883.
+1756421486: New client connected from 172.22.0.4:56953 as auto-21A670C3-91DF-944D-5F8B-AE12D202A8F9 (p2, c1, k60).
+1756421491: Client auto-CA76F53A-90E4-7381-5D11-C0B9E5E413EF closed its connection.
+1756421492: New connection from 172.22.0.5:40093 on port 1883.
+1756421492: New client connected from 172.22.0.5:40093 as auto-0ED4DB4F-54E4-9EF0-D363-AE09BE434AC1 (p2, c1, k60).
+1756421501: Client auto-21A670C3-91DF-944D-5F8B-AE12D202A8F9 disconnected.
+1756421502: New connection from 172.22.0.4:45221 on port 1883.
+1756421502: New client connected from 172.22.0.4:45221 as auto-F9618BCB-C2E4-DAAE-AD2F-3C5B7DC7EDDC (p2, c1, k60).
+1756421516: Client auto-F9618BCB-C2E4-DAAE-AD2F-3C5B7DC7EDDC disconnected.
+1756421517: New connection from 172.22.0.4:45059 on port 1883.
+1756421517: New client connected from 172.22.0.4:45059 as auto-6EA0D322-C3D6-A6EC-379F-E9BD1CF476BA (p2, c1, k60).
+1756421531: Client auto-6EA0D322-C3D6-A6EC-379F-E9BD1CF476BA disconnected.
+1756421532: New connection from 172.22.0.4:36049 on port 1883.
+1756421532: New client connected from 172.22.0.4:36049 as auto-F307D312-E6A7-57E6-7174-152920B1C850 (p2, c1, k60).
+1756421546: Client auto-F307D312-E6A7-57E6-7174-152920B1C850 disconnected.
+1756421547: New connection from 172.22.0.4:48591 on port 1883.
+1756421547: New client connected from 172.22.0.4:48591 as auto-1F66D14B-647F-BA9E-A0E6-B6E1C4CAFCA1 (p2, c1, k60).
+1756421561: Client auto-1F66D14B-647F-BA9E-A0E6-B6E1C4CAFCA1 disconnected.
+1756421562: New connection from 172.22.0.4:50501 on port 1883.
+1756421562: New client connected from 172.22.0.4:50501 as auto-84937372-CC49-DD36-7A45-22BA2C9891FF (p2, c1, k60).
+1756421577: Client auto-84937372-CC49-DD36-7A45-22BA2C9891FF disconnected.
+1756421578: New connection from 172.22.0.4:43483 on port 1883.
+1756421578: New client connected from 172.22.0.4:43483 as auto-94B27D1F-3D51-C326-B52F-5AD05B8278B5 (p2, c1, k60).
+1756421592: Client auto-94B27D1F-3D51-C326-B52F-5AD05B8278B5 disconnected.
+1756421592: New connection from 172.22.0.4:33399 on port 1883.
+1756421592: New client connected from 172.22.0.4:33399 as auto-A9D1D1AA-D22A-6365-0DF5-8FC2EE3FA3D7 (p2, c1, k60).
+1756421607: Client auto-A9D1D1AA-D22A-6365-0DF5-8FC2EE3FA3D7 disconnected.
+1756421607: New connection from 172.22.0.4:57797 on port 1883.
+1756421607: New client connected from 172.22.0.4:57797 as auto-1B8CF9B3-2A9C-99B6-CF18-71F3BD9BC79C (p2, c1, k60).
+1756421612: Client auto-0ED4DB4F-54E4-9EF0-D363-AE09BE434AC1 closed its connection.
+1756421613: New connection from 172.22.0.5:50751 on port 1883.
+1756421613: New client connected from 172.22.0.5:50751 as auto-18D872E9-5D45-0F71-7A58-989C9661178B (p2, c1, k60).
+1756421622: Client auto-1B8CF9B3-2A9C-99B6-CF18-71F3BD9BC79C disconnected.
+1756421622: New connection from 172.22.0.4:52425 on port 1883.
+1756421622: New client connected from 172.22.0.4:52425 as auto-D0FF2E3B-A12F-18D0-1F50-938F218A4E92 (p2, c1, k60).
+1756421636: Client auto-D0FF2E3B-A12F-18D0-1F50-938F218A4E92 disconnected.
+1756421637: New connection from 172.22.0.4:49683 on port 1883.
+1756421637: New client connected from 172.22.0.4:49683 as auto-CB863E5B-324C-01FC-B7E8-A477BBAA7D79 (p2, c1, k60).
+1756421651: Client auto-CB863E5B-324C-01FC-B7E8-A477BBAA7D79 disconnected.
+1756421652: New connection from 172.22.0.4:50773 on port 1883.
+1756421652: New client connected from 172.22.0.4:50773 as auto-39F62FCE-8752-D8F6-F67D-B5F73ED97CDE (p2, c1, k60).
+1756421666: Client auto-39F62FCE-8752-D8F6-F67D-B5F73ED97CDE disconnected.
+1756421667: New connection from 172.22.0.4:53935 on port 1883.
+1756421667: New client connected from 172.22.0.4:53935 as auto-11577152-6813-E952-E27F-67F89BC56D7E (p2, c1, k60).
+1756421681: Client auto-11577152-6813-E952-E27F-67F89BC56D7E disconnected.
+1756421682: New connection from 172.22.0.4:36571 on port 1883.
+1756421682: New client connected from 172.22.0.4:36571 as auto-B440B0F3-D10A-F04A-1E8A-55B4FC95D30D (p2, c1, k60).
+1756421696: Client auto-B440B0F3-D10A-F04A-1E8A-55B4FC95D30D disconnected.
+1756421697: New connection from 172.22.0.4:56029 on port 1883.
+1756421697: New client connected from 172.22.0.4:56029 as auto-AF21D8AD-AF96-F3E8-36F9-E4167A481AF5 (p2, c1, k60).
+1756421711: Client auto-AF21D8AD-AF96-F3E8-36F9-E4167A481AF5 disconnected.
+1756421712: New connection from 172.22.0.4:45517 on port 1883.
+1756421712: New client connected from 172.22.0.4:45517 as auto-D14BBCEE-45AA-4791-B2FF-8ECE097296DB (p2, c1, k60).
+1756421726: Client auto-D14BBCEE-45AA-4791-B2FF-8ECE097296DB disconnected.
+1756421727: New connection from 172.22.0.4:53539 on port 1883.
+1756421727: New client connected from 172.22.0.4:53539 as auto-DDA869B5-C2AF-DCB4-BFE6-052BF6EF18C5 (p2, c1, k60).
+1756421733: Client auto-18D872E9-5D45-0F71-7A58-989C9661178B closed its connection.
+1756421734: New connection from 172.22.0.5:45151 on port 1883.
+1756421734: New client connected from 172.22.0.5:45151 as auto-AED91424-226E-0E02-5614-BDECB2A74796 (p2, c1, k60).
+1756421741: Client auto-DDA869B5-C2AF-DCB4-BFE6-052BF6EF18C5 disconnected.
+1756421742: New connection from 172.22.0.4:36369 on port 1883.
+1756421742: New client connected from 172.22.0.4:36369 as auto-673188DD-7B52-E326-8F6E-8F84C869E65F (p2, c1, k60).
+1756421756: Client auto-673188DD-7B52-E326-8F6E-8F84C869E65F disconnected.
+1756421757: New connection from 172.22.0.4:49671 on port 1883.
+1756421757: New client connected from 172.22.0.4:49671 as auto-6E2E9506-BA75-518D-7C3D-2AB245EA7859 (p2, c1, k60).
+1756421771: Client auto-6E2E9506-BA75-518D-7C3D-2AB245EA7859 disconnected.
+1756421772: New connection from 172.22.0.4:48339 on port 1883.
+1756421772: New client connected from 172.22.0.4:48339 as auto-7D2393A4-0334-F844-0787-F950D883A1DD (p2, c1, k60).
+1756421787: Client auto-7D2393A4-0334-F844-0787-F950D883A1DD disconnected.
+1756421788: New connection from 172.22.0.4:33005 on port 1883.
+1756421788: New client connected from 172.22.0.4:33005 as auto-8A1CE187-46A6-0627-9B26-B15C992DDA6C (p2, c1, k60).
+1756421802: Client auto-8A1CE187-46A6-0627-9B26-B15C992DDA6C disconnected.
+1756421803: New connection from 172.22.0.4:43053 on port 1883.
+1756421803: New client connected from 172.22.0.4:43053 as auto-1E90B929-A1BB-CC19-7F05-A09AC484E9E8 (p2, c1, k60).
+1756421817: Client auto-1E90B929-A1BB-CC19-7F05-A09AC484E9E8 disconnected.
+1756421818: New connection from 172.22.0.4:60251 on port 1883.
+1756421818: New client connected from 172.22.0.4:60251 as auto-D801946D-E8F0-7889-072B-DF17E9369CF0 (p2, c1, k60).
+1756421832: Client auto-D801946D-E8F0-7889-072B-DF17E9369CF0 disconnected.
+1756421833: New connection from 172.22.0.4:47263 on port 1883.
+1756421833: New client connected from 172.22.0.4:47263 as auto-059F06ED-9624-A3A9-7B5A-E4EAAF54646C (p2, c1, k60).
+1756421847: Client auto-059F06ED-9624-A3A9-7B5A-E4EAAF54646C disconnected.
+1756421848: New connection from 172.22.0.4:41967 on port 1883.
+1756421848: New client connected from 172.22.0.4:41967 as auto-092BB516-19CE-5294-0242-DF0A2D1CBFB0 (p2, c1, k60).
+1756421854: Client auto-AED91424-226E-0E02-5614-BDECB2A74796 closed its connection.
+1756421855: New connection from 172.22.0.5:38307 on port 1883.
+1756421855: New client connected from 172.22.0.5:38307 as auto-9676C463-AF55-2566-B993-19EFA24D5E6C (p2, c1, k60).
+1756421862: Client auto-092BB516-19CE-5294-0242-DF0A2D1CBFB0 disconnected.
+1756421863: New connection from 172.22.0.4:36433 on port 1883.
+1756421863: New client connected from 172.22.0.4:36433 as auto-4C69305E-A1E2-090C-90AF-98AA7AEB4FC0 (p2, c1, k60).
+1756421877: Client auto-4C69305E-A1E2-090C-90AF-98AA7AEB4FC0 disconnected.
+1756421878: New connection from 172.22.0.4:54327 on port 1883.
+1756421878: New client connected from 172.22.0.4:54327 as auto-D93914B2-D0B4-1D59-8D3F-244CF770B630 (p2, c1, k60).
+1756421893: Client auto-D93914B2-D0B4-1D59-8D3F-244CF770B630 disconnected.
+1756421894: New connection from 172.22.0.4:41661 on port 1883.
+1756421894: New client connected from 172.22.0.4:41661 as auto-EDDDBAA4-A891-7610-0A7C-B323741CA801 (p2, c1, k60).
+1756421908: Client auto-EDDDBAA4-A891-7610-0A7C-B323741CA801 disconnected.
+1756421909: New connection from 172.22.0.4:39955 on port 1883.
+1756421909: New client connected from 172.22.0.4:39955 as auto-50AE93B9-8AEF-C537-FB92-9B5D7E12C8E2 (p2, c1, k60).
+1756421923: Client auto-50AE93B9-8AEF-C537-FB92-9B5D7E12C8E2 disconnected.
+1756421924: New connection from 172.22.0.4:37529 on port 1883.
+1756421924: New client connected from 172.22.0.4:37529 as auto-64A4899B-C611-DCBB-A63A-24DF1A604BBD (p2, c1, k60).
+1756421938: Client auto-64A4899B-C611-DCBB-A63A-24DF1A604BBD disconnected.
+1756421939: New connection from 172.22.0.4:54657 on port 1883.
+1756421939: New client connected from 172.22.0.4:54657 as auto-30623D05-E893-BA34-676C-3C53118B34DE (p2, c1, k60).
+1756421954: Client auto-30623D05-E893-BA34-676C-3C53118B34DE disconnected.
+1756421955: New connection from 172.22.0.4:33415 on port 1883.
+1756421955: New client connected from 172.22.0.4:33415 as auto-2411F4B2-9584-1EC0-85AD-AFD1E380D80B (p2, c1, k60).
+1756421969: Client auto-2411F4B2-9584-1EC0-85AD-AFD1E380D80B disconnected.
+1756421970: New connection from 172.22.0.4:51157 on port 1883.
+1756421970: New client connected from 172.22.0.4:51157 as auto-9E744BC4-7B1A-AC9D-5B0F-C373B65DCE0F (p2, c1, k60).
+1756421975: Client auto-9676C463-AF55-2566-B993-19EFA24D5E6C closed its connection.
+1756421976: New connection from 172.22.0.5:42115 on port 1883.
+1756421976: New client connected from 172.22.0.5:42115 as auto-6403DC26-057F-61BD-E325-9AD6606A8659 (p2, c1, k60).
+1756421984: Client auto-9E744BC4-7B1A-AC9D-5B0F-C373B65DCE0F disconnected.
+1756421985: New connection from 172.22.0.4:33515 on port 1883.
+1756421985: New client connected from 172.22.0.4:33515 as auto-5DDF5616-544A-6535-34B9-A2FEB3A52573 (p2, c1, k60).
+1756421999: Client auto-5DDF5616-544A-6535-34B9-A2FEB3A52573 disconnected.
+1756421999: New connection from 172.22.0.4:59285 on port 1883.
+1756421999: New client connected from 172.22.0.4:59285 as auto-4330EDEC-8A5F-FD9A-38F9-9D3B63335B09 (p2, c1, k60).
+1756422014: Client auto-4330EDEC-8A5F-FD9A-38F9-9D3B63335B09 disconnected.
+1756422015: New connection from 172.22.0.4:49147 on port 1883.
+1756422015: New client connected from 172.22.0.4:49147 as auto-A60DD2B6-AEDE-0C38-73CF-045D2CE54FB6 (p2, c1, k60).
+1756422029: Client auto-A60DD2B6-AEDE-0C38-73CF-045D2CE54FB6 disconnected.
+1756422029: New connection from 172.22.0.4:47661 on port 1883.
+1756422029: New client connected from 172.22.0.4:47661 as auto-0A4B34D4-8F9C-0B79-9D7A-D0C426C97483 (p2, c1, k60).
+1756422044: Client auto-0A4B34D4-8F9C-0B79-9D7A-D0C426C97483 disconnected.
+1756422044: New connection from 172.22.0.4:41033 on port 1883.
+1756422044: New client connected from 172.22.0.4:41033 as auto-70242D4F-AF3F-7672-0CDE-86D9DBD040E8 (p2, c1, k60).
+1756422059: Client auto-70242D4F-AF3F-7672-0CDE-86D9DBD040E8 disconnected.
+1756422059: New connection from 172.22.0.4:49255 on port 1883.
+1756422059: New client connected from 172.22.0.4:49255 as auto-EA3B65C9-0EB3-3243-A610-1A0F17A0CF61 (p2, c1, k60).
+1756422074: Client auto-EA3B65C9-0EB3-3243-A610-1A0F17A0CF61 disconnected.
+1756422075: New connection from 172.22.0.4:41237 on port 1883.
+1756422075: New client connected from 172.22.0.4:41237 as auto-14EEA3EC-7C7D-3188-9CA3-26B1B0E6E6BF (p2, c1, k60).
+1756422089: Client auto-14EEA3EC-7C7D-3188-9CA3-26B1B0E6E6BF disconnected.
+1756422090: New connection from 172.22.0.4:37493 on port 1883.
+1756422090: New client connected from 172.22.0.4:37493 as auto-69B2A238-9E16-DDF0-5C2E-100093F283A3 (p2, c1, k60).
+1756422096: Client auto-6403DC26-057F-61BD-E325-9AD6606A8659 closed its connection.
+1756422097: New connection from 172.22.0.5:54625 on port 1883.
+1756422097: New client connected from 172.22.0.5:54625 as auto-D4408998-2521-5A72-734B-7516C01B0221 (p2, c1, k60).
+1756422104: Client auto-69B2A238-9E16-DDF0-5C2E-100093F283A3 disconnected.
+1756422105: New connection from 172.22.0.4:42503 on port 1883.
+1756422105: New client connected from 172.22.0.4:42503 as auto-1FAC6CE7-55DE-BA6D-14AC-8EE8EEB08290 (p2, c1, k60).
+1756422119: Client auto-1FAC6CE7-55DE-BA6D-14AC-8EE8EEB08290 disconnected.
+1756422120: New connection from 172.22.0.4:37769 on port 1883.
+1756422120: New client connected from 172.22.0.4:37769 as auto-5D0695BE-99DD-0E72-0480-B1E66050ED2D (p2, c1, k60).
+1756422135: Client auto-5D0695BE-99DD-0E72-0480-B1E66050ED2D disconnected.
+1756422136: New connection from 172.22.0.4:60035 on port 1883.
+1756422136: New client connected from 172.22.0.4:60035 as auto-4820B200-D3DB-0565-580F-C24B467643E5 (p2, c1, k60).
+1756422150: Client auto-4820B200-D3DB-0565-580F-C24B467643E5 disconnected.
+1756422151: New connection from 172.22.0.4:36309 on port 1883.
+1756422151: New client connected from 172.22.0.4:36309 as auto-29462095-64E8-EB7B-DF59-2BA4686F2B9A (p2, c1, k60).
+1756422165: Client auto-29462095-64E8-EB7B-DF59-2BA4686F2B9A disconnected.
+1756422166: New connection from 172.22.0.4:52355 on port 1883.
+1756422166: New client connected from 172.22.0.4:52355 as auto-36992569-5BF6-DB60-4F2B-B45A3F685DE8 (p2, c1, k60).
+1756422180: Client auto-36992569-5BF6-DB60-4F2B-B45A3F685DE8 disconnected.
+1756422181: New connection from 172.22.0.4:59201 on port 1883.
+1756422181: New client connected from 172.22.0.4:59201 as auto-8EE73205-F6D6-2F4A-3C2E-0EFC1D0FD7A1 (p2, c1, k60).
+1756422195: Client auto-8EE73205-F6D6-2F4A-3C2E-0EFC1D0FD7A1 disconnected.
+1756422196: New connection from 172.22.0.4:56441 on port 1883.
+1756422196: New client connected from 172.22.0.4:56441 as auto-78725ED5-283E-AFEC-B99E-8CB92E23F2A4 (p2, c1, k60).
+1756422210: Client auto-78725ED5-283E-AFEC-B99E-8CB92E23F2A4 disconnected.
+1756422211: New connection from 172.22.0.4:48663 on port 1883.
+1756422211: New client connected from 172.22.0.4:48663 as auto-750EA175-0F2A-C737-D3D7-51E01FB7E1B4 (p2, c1, k60).
+1756422217: Client auto-D4408998-2521-5A72-734B-7516C01B0221 closed its connection.
+1756422218: New connection from 172.22.0.5:54563 on port 1883.
+1756422218: New client connected from 172.22.0.5:54563 as auto-DDCC8834-6DBD-ACC6-9BF8-6D0F74AEDFDA (p2, c1, k60).
+1756422225: Client auto-750EA175-0F2A-C737-D3D7-51E01FB7E1B4 disconnected.
+1756422225: New connection from 172.22.0.4:57229 on port 1883.
+1756422225: New client connected from 172.22.0.4:57229 as auto-BD9601A3-F67C-5FBC-B3D7-EAD8D4BE4BFE (p2, c1, k60).
+1756422240: Client auto-BD9601A3-F67C-5FBC-B3D7-EAD8D4BE4BFE disconnected.
+1756422240: New connection from 172.22.0.4:55217 on port 1883.
+1756422240: New client connected from 172.22.0.4:55217 as auto-BE598AA3-BB04-6CB8-72B1-860AE43B1653 (p2, c1, k60).
+1756422255: Client auto-BE598AA3-BB04-6CB8-72B1-860AE43B1653 disconnected.
+1756422255: New connection from 172.22.0.4:41721 on port 1883.
+1756422255: New client connected from 172.22.0.4:41721 as auto-18353683-20D3-118F-5436-49D6CC1D1946 (p2, c1, k60).
+1756422270: Client auto-18353683-20D3-118F-5436-49D6CC1D1946 disconnected.
+1756422270: New connection from 172.22.0.4:60329 on port 1883.
+1756422270: New client connected from 172.22.0.4:60329 as auto-75CD23BC-AD6E-59AC-7665-FD54BC408C20 (p2, c1, k60).
+1756422284: Client auto-75CD23BC-AD6E-59AC-7665-FD54BC408C20 disconnected.
+1756422285: New connection from 172.22.0.4:36293 on port 1883.
+1756422285: New client connected from 172.22.0.4:36293 as auto-2355CF64-1390-7428-1586-B0B3DBBF5E05 (p2, c1, k60).
+1756422299: Client auto-2355CF64-1390-7428-1586-B0B3DBBF5E05 disconnected.
+1756422300: New connection from 172.22.0.4:36683 on port 1883.
+1756422300: New client connected from 172.22.0.4:36683 as auto-E01CFAD2-5E1B-F7E9-4A21-BB6C732D88C2 (p2, c1, k60).
+1756422314: Client auto-E01CFAD2-5E1B-F7E9-4A21-BB6C732D88C2 disconnected.
+1756422315: New connection from 172.22.0.4:47185 on port 1883.
+1756422315: New client connected from 172.22.0.4:47185 as auto-B4BC1B00-4DAB-44F3-507E-0107E8A4FDB6 (p2, c1, k60).
+1756422329: Client auto-B4BC1B00-4DAB-44F3-507E-0107E8A4FDB6 disconnected.
+1756422330: New connection from 172.22.0.4:45605 on port 1883.
+1756422330: New client connected from 172.22.0.4:45605 as auto-85EBC422-2528-474B-63AE-5E94D62725A4 (p2, c1, k60).
+1756422338: Client auto-DDCC8834-6DBD-ACC6-9BF8-6D0F74AEDFDA closed its connection.
+1756422339: New connection from 172.22.0.5:44027 on port 1883.
+1756422339: New client connected from 172.22.0.5:44027 as auto-0D6AEEAB-1F1D-1100-795B-7ACCB50CC5C3 (p2, c1, k60).
+1756422344: Client auto-85EBC422-2528-474B-63AE-5E94D62725A4 disconnected.
+1756422345: New connection from 172.22.0.4:60627 on port 1883.
+1756422345: New client connected from 172.22.0.4:60627 as auto-59B55E2D-EAB1-723E-B54C-E265F438AAF1 (p2, c1, k60).
+1756422359: Client auto-59B55E2D-EAB1-723E-B54C-E265F438AAF1 disconnected.
+1756422359: New connection from 172.22.0.4:39451 on port 1883.
+1756422359: New client connected from 172.22.0.4:39451 as auto-36B4FD56-4D3A-7F31-B09A-9933048D4013 (p2, c1, k60).
+1756422374: Client auto-36B4FD56-4D3A-7F31-B09A-9933048D4013 disconnected.
+1756422374: New connection from 172.22.0.4:60093 on port 1883.
+1756422374: New client connected from 172.22.0.4:60093 as auto-2C024861-7FDB-0685-5AC4-A3A7AEFD3931 (p2, c1, k60).
+1756422389: Client auto-2C024861-7FDB-0685-5AC4-A3A7AEFD3931 disconnected.
+1756422389: New connection from 172.22.0.4:59643 on port 1883.
+1756422389: New client connected from 172.22.0.4:59643 as auto-194CB246-78FF-5D0B-316B-6C4E011E1321 (p2, c1, k60).
+1756422404: Client auto-194CB246-78FF-5D0B-316B-6C4E011E1321 disconnected.
+1756422404: New connection from 172.22.0.4:52151 on port 1883.
+1756422404: New client connected from 172.22.0.4:52151 as auto-AC26E9D9-4C30-7AF4-708E-7C465B59E4F6 (p2, c1, k60).
+1756422418: Client auto-AC26E9D9-4C30-7AF4-708E-7C465B59E4F6 disconnected.
+1756422419: New connection from 172.22.0.4:32815 on port 1883.
+1756422419: New client connected from 172.22.0.4:32815 as auto-F08141FC-3E3E-2EA9-28F9-8BBE1EE45664 (p2, c1, k60).
+1756422433: Client auto-F08141FC-3E3E-2EA9-28F9-8BBE1EE45664 disconnected.
+1756422434: New connection from 172.22.0.4:33323 on port 1883.
+1756422434: New client connected from 172.22.0.4:33323 as auto-59CD3580-9C5E-12AF-842D-5DF6F9E0ABE2 (p2, c1, k60).
+1756422449: Client auto-59CD3580-9C5E-12AF-842D-5DF6F9E0ABE2 disconnected.
+1756422450: New connection from 172.22.0.4:43353 on port 1883.
+1756422450: New client connected from 172.22.0.4:43353 as auto-2EB8FCEC-5977-73B2-91A6-69022F873970 (p2, c1, k60).
+1756422460: Client auto-0D6AEEAB-1F1D-1100-795B-7ACCB50CC5C3 closed its connection.
+1756422461: New connection from 172.22.0.5:52961 on port 1883.
+1756422461: New client connected from 172.22.0.5:52961 as auto-619BBC89-3B9F-3673-71A2-8FD596F8769F (p2, c1, k60).
+1756422464: Client auto-2EB8FCEC-5977-73B2-91A6-69022F873970 disconnected.
+1756422465: New connection from 172.22.0.4:36213 on port 1883.
+1756422465: New client connected from 172.22.0.4:36213 as auto-4DA9FC75-956F-2C78-B169-449CC08C0811 (p2, c1, k60).
+1756422479: Client auto-4DA9FC75-956F-2C78-B169-449CC08C0811 disconnected.
+1756422480: New connection from 172.22.0.4:58955 on port 1883.
+1756422480: New client connected from 172.22.0.4:58955 as auto-43844B79-692E-B06A-FB6F-44EFD0275470 (p2, c1, k60).
+1756422494: Client auto-43844B79-692E-B06A-FB6F-44EFD0275470 disconnected.
+1756422495: New connection from 172.22.0.4:47349 on port 1883.
+1756422495: New client connected from 172.22.0.4:47349 as auto-928E95DA-6D0D-72C4-F553-2258895B83DE (p2, c1, k60).
+1756422509: Client auto-928E95DA-6D0D-72C4-F553-2258895B83DE disconnected.
+1756422510: New connection from 172.22.0.4:59307 on port 1883.
+1756422510: New client connected from 172.22.0.4:59307 as auto-9CF56BF6-045D-7CC3-6422-B63073670A5E (p2, c1, k60).
+1756422524: Client auto-9CF56BF6-045D-7CC3-6422-B63073670A5E disconnected.
+1756422524: New connection from 172.22.0.4:42563 on port 1883.
+1756422524: New client connected from 172.22.0.4:42563 as auto-8AA7D8D3-E5A9-78D8-89CF-487A43B0077E (p2, c1, k60).
+1756422539: Client auto-8AA7D8D3-E5A9-78D8-89CF-487A43B0077E disconnected.
+1756422539: New connection from 172.22.0.4:51379 on port 1883.
+1756422539: New client connected from 172.22.0.4:51379 as auto-302A6E63-AF78-8341-5262-39C5DAE5C582 (p2, c1, k60).
+1756422554: Client auto-302A6E63-AF78-8341-5262-39C5DAE5C582 disconnected.
+1756422554: New connection from 172.22.0.4:51727 on port 1883.
+1756422554: New client connected from 172.22.0.4:51727 as auto-5233AFEE-8422-86C1-A426-E5D2852CB4A0 (p2, c1, k60).
+1756422569: Client auto-5233AFEE-8422-86C1-A426-E5D2852CB4A0 disconnected.
+1756422576: Client auto-619BBC89-3B9F-3673-71A2-8FD596F8769F closed its connection.
+1756422578: New connection from 172.22.0.6:58721 on port 1883.
+1756422578: New client connected from 172.22.0.6:58721 as auto-28F92668-A8B4-7DE7-1213-A8A0A79865D7 (p2, c1, k60).
+1756422578: New connection from 172.22.0.5:48661 on port 1883.
+1756422578: New client connected from 172.22.0.5:48661 as auto-9575940C-6310-E979-02F7-1A01D5A4057E (p2, c1, k60).
+1756422592: Client auto-28F92668-A8B4-7DE7-1213-A8A0A79865D7 disconnected.
+1756422594: New connection from 172.22.0.6:60269 on port 1883.
+1756422594: New client connected from 172.22.0.6:60269 as auto-5D0DC7BC-AA2C-1339-F5F0-4A3423E33827 (p2, c1, k60).
+1756422608: Client auto-5D0DC7BC-AA2C-1339-F5F0-4A3423E33827 disconnected.
+1756422609: New connection from 172.22.0.6:56697 on port 1883.
+1756422609: New client connected from 172.22.0.6:56697 as auto-22171F96-801F-DC65-2D70-573FAF438DEF (p2, c1, k60).
+1756422623: Client auto-22171F96-801F-DC65-2D70-573FAF438DEF disconnected.
+1756422624: New connection from 172.22.0.6:57979 on port 1883.
+1756422624: New client connected from 172.22.0.6:57979 as auto-4B75D340-64CC-A9C2-F99E-28BC427DA7CC (p2, c1, k60).
+1756422632: Client auto-9575940C-6310-E979-02F7-1A01D5A4057E closed its connection.
+1756422638: Client auto-4B75D340-64CC-A9C2-F99E-28BC427DA7CC disconnected.
+1756423026: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756424320: New connection from 172.22.0.2:34783 on port 1883.
+1756424320: New client connected from 172.22.0.2:34783 as auto-8B0F30DE-4D69-E73A-5593-A872C0F64046 (p2, c1, k60).
+1756424321: New connection from 172.22.0.6:43913 on port 1883.
+1756424321: New client connected from 172.22.0.6:43913 as auto-68D4357A-86EF-69FA-DD12-045DB43F2F7A (p2, c1, k60).
+1756424334: Client auto-8B0F30DE-4D69-E73A-5593-A872C0F64046 disconnected.
+1756424335: New connection from 172.22.0.2:34213 on port 1883.
+1756424335: New client connected from 172.22.0.2:34213 as auto-DCFB9015-481F-30D0-8C29-FDDF8C07B959 (p2, c1, k60).
+1756424349: Client auto-DCFB9015-481F-30D0-8C29-FDDF8C07B959 disconnected.
+1756424349: Client auto-68D4357A-86EF-69FA-DD12-045DB43F2F7A closed its connection.
+1756424350: New connection from 172.22.0.2:37127 on port 1883.
+1756424350: New client connected from 172.22.0.2:37127 as auto-C6AAD2B7-1990-D4C5-EE6E-4FA54C82F0AA (p2, c1, k60).
+1756424363: Client auto-C6AAD2B7-1990-D4C5-EE6E-4FA54C82F0AA closed its connection.
+1756424421: mosquitto version 2.0.22 terminating
+1756424421: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756424458: mosquitto version 2.0.22 starting
+1756424458: Config loaded from /mosquitto/config/mosquitto.conf.
+1756424458: Opening ipv4 listen socket on port 1883.
+1756424458: Opening ipv6 listen socket on port 1883.
+1756424458: Opening websockets listen socket on port 9001.
+1756424458: mosquitto version 2.0.22 running
+1756424458: New connection from 172.22.0.5:32923 on port 1883.
+1756424458: New client connected from 172.22.0.5:32923 as auto-9AD78599-A0A4-8B2B-377E-64C48788B3A8 (p2, c1, k60).
+1756424459: New connection from 172.22.0.7:51047 on port 1883.
+1756424459: New client connected from 172.22.0.7:51047 as auto-EC967981-C33D-2FC2-4CB1-B252574C42B9 (p2, c1, k60).
+1756424473: Client auto-9AD78599-A0A4-8B2B-377E-64C48788B3A8 disconnected.
+1756424473: New connection from 172.22.0.5:47181 on port 1883.
+1756424473: New client connected from 172.22.0.5:47181 as auto-688B777D-6E75-6057-2A4F-0B8E01A81766 (p2, c1, k60).
+1756424488: Client auto-688B777D-6E75-6057-2A4F-0B8E01A81766 disconnected.
+1756424488: New connection from 172.22.0.5:47809 on port 1883.
+1756424488: New client connected from 172.22.0.5:47809 as auto-5355F410-6B58-3C93-C163-C2BE3E681852 (p2, c1, k60).
+1756424502: Client auto-5355F410-6B58-3C93-C163-C2BE3E681852 disconnected.
+1756424503: New connection from 172.22.0.5:54371 on port 1883.
+1756424503: New client connected from 172.22.0.5:54371 as auto-D5737999-2168-EBC0-6AB7-FB4CF5A3FB6E (p2, c1, k60).
+1756424517: Client auto-D5737999-2168-EBC0-6AB7-FB4CF5A3FB6E disconnected.
+1756424518: New connection from 172.22.0.5:53435 on port 1883.
+1756424518: New client connected from 172.22.0.5:53435 as auto-B21069B5-64BC-4DDA-3A8D-AD3836BF890B (p2, c1, k60).
+1756424532: Client auto-B21069B5-64BC-4DDA-3A8D-AD3836BF890B disconnected.
+1756424533: New connection from 172.22.0.5:38775 on port 1883.
+1756424533: New client connected from 172.22.0.5:38775 as auto-5EE4FD1A-8F9C-2B3A-AC59-9323B7A75365 (p2, c1, k60).
+1756424547: Client auto-5EE4FD1A-8F9C-2B3A-AC59-9323B7A75365 disconnected.
+1756424548: New connection from 172.22.0.5:47809 on port 1883.
+1756424548: New client connected from 172.22.0.5:47809 as auto-62D6C8FC-4A79-D104-70C0-F0E9D6A85992 (p2, c1, k60).
+1756424562: Client auto-62D6C8FC-4A79-D104-70C0-F0E9D6A85992 disconnected.
+1756424563: New connection from 172.22.0.5:59803 on port 1883.
+1756424563: New client connected from 172.22.0.5:59803 as auto-4BCBBDF1-AAB6-B217-E1CB-A4F7731B2868 (p2, c1, k60).
+1756424577: Client auto-4BCBBDF1-AAB6-B217-E1CB-A4F7731B2868 disconnected.
+1756424578: New connection from 172.22.0.5:42395 on port 1883.
+1756424578: New client connected from 172.22.0.5:42395 as auto-C69DBC82-1A72-E456-50F3-2E379EAAA20D (p2, c1, k60).
+1756424592: Client auto-C69DBC82-1A72-E456-50F3-2E379EAAA20D disconnected.
+1756424593: New connection from 172.22.0.5:36677 on port 1883.
+1756424593: New client connected from 172.22.0.5:36677 as auto-A89D950E-63D9-6370-BBEF-C84B64D2208C (p2, c1, k60).
+1756424607: Client auto-A89D950E-63D9-6370-BBEF-C84B64D2208C disconnected.
+1756424608: New connection from 172.22.0.5:59019 on port 1883.
+1756424608: New client connected from 172.22.0.5:59019 as auto-49D6111D-5050-3E79-1D6C-DA2AD22A6460 (p2, c1, k60).
+1756424622: Client auto-49D6111D-5050-3E79-1D6C-DA2AD22A6460 disconnected.
+1756424623: New connection from 172.22.0.5:39127 on port 1883.
+1756424623: New client connected from 172.22.0.5:39127 as auto-4996F5CC-BD78-6E49-B9D9-B835BC617218 (p2, c1, k60).
+1756424637: Client auto-4996F5CC-BD78-6E49-B9D9-B835BC617218 disconnected.
+1756424638: New connection from 172.22.0.5:60299 on port 1883.
+1756424638: New client connected from 172.22.0.5:60299 as auto-2246145D-9B10-4BC9-23B7-5491BF241828 (p2, c1, k60).
+1756424652: Client auto-2246145D-9B10-4BC9-23B7-5491BF241828 disconnected.
+1756424653: New connection from 172.22.0.5:49191 on port 1883.
+1756424653: New client connected from 172.22.0.5:49191 as auto-77ED1D4A-CBC5-D304-8211-DEB1BE068CF6 (p2, c1, k60).
+1756424667: Client auto-77ED1D4A-CBC5-D304-8211-DEB1BE068CF6 disconnected.
+1756424668: New connection from 172.22.0.5:55279 on port 1883.
+1756424668: New client connected from 172.22.0.5:55279 as auto-17DC9872-4A4F-02C9-9B15-D1AF8BE6ACF8 (p2, c1, k60).
+1756424682: Client auto-17DC9872-4A4F-02C9-9B15-D1AF8BE6ACF8 disconnected.
+1756424683: New connection from 172.22.0.5:37019 on port 1883.
+1756424683: New client connected from 172.22.0.5:37019 as auto-68DCA5BF-B432-3AB8-014A-A73C94F765C5 (p2, c1, k60).
+1756424698: Client auto-68DCA5BF-B432-3AB8-014A-A73C94F765C5 disconnected.
+1756424699: New connection from 172.22.0.5:54867 on port 1883.
+1756424699: New client connected from 172.22.0.5:54867 as auto-00A3367A-E7DC-EC05-9936-F30ED66823A8 (p2, c1, k60).
+1756424713: Client auto-00A3367A-E7DC-EC05-9936-F30ED66823A8 disconnected.
+1756424714: New connection from 172.22.0.5:55823 on port 1883.
+1756424714: New client connected from 172.22.0.5:55823 as auto-B0FB868F-89F7-4C43-E9C8-CEA77E04959B (p2, c1, k60).
+1756424724: Client auto-EC967981-C33D-2FC2-4CB1-B252574C42B9 closed its connection.
+1756424724: Client auto-B0FB868F-89F7-4C43-E9C8-CEA77E04959B closed its connection.
+1756424725: mosquitto version 2.0.22 terminating
+1756424725: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756424886: mosquitto version 2.0.22 starting
+1756424886: Config loaded from /mosquitto/config/mosquitto.conf.
+1756424886: Opening ipv4 listen socket on port 1883.
+1756424886: Opening ipv6 listen socket on port 1883.
+1756424886: Opening websockets listen socket on port 9001.
+1756424886: mosquitto version 2.0.22 running
+1756424886: New connection from 172.22.0.5:43739 on port 1883.
+1756424886: New client connected from 172.22.0.5:43739 as auto-E31A1DCE-D6CD-7CCB-3BC4-44A96142DEAE (p2, c1, k60).
+1756424886: New connection from 172.22.0.6:41757 on port 1883.
+1756424886: New client connected from 172.22.0.6:41757 as auto-764151E4-A724-1939-3F8B-F0BAAA5A1C7F (p2, c1, k60).
+1756424901: Client auto-E31A1DCE-D6CD-7CCB-3BC4-44A96142DEAE disconnected.
+1756424902: New connection from 172.22.0.5:39523 on port 1883.
+1756424902: New client connected from 172.22.0.5:39523 as auto-ED6D6068-83DB-E41B-D0BB-221543DBFCCE (p2, c1, k60).
+1756424907: Client auto-764151E4-A724-1939-3F8B-F0BAAA5A1C7F closed its connection.
+1756424913: Client auto-ED6D6068-83DB-E41B-D0BB-221543DBFCCE closed its connection.
+1756425835: mosquitto version 2.0.22 terminating
+1756425835: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756425848: mosquitto version 2.0.22 starting
+1756425848: Config loaded from /mosquitto/config/mosquitto.conf.
+1756425848: Opening ipv4 listen socket on port 1883.
+1756425848: Opening ipv6 listen socket on port 1883.
+1756425848: Opening websockets listen socket on port 9001.
+1756425848: mosquitto version 2.0.22 running
+1756425849: New connection from 172.22.0.5:60557 on port 1883.
+1756425849: New client connected from 172.22.0.5:60557 as auto-28511548-F8B2-6E62-178E-635E2C423890 (p2, c1, k60).
+1756425849: New connection from 172.22.0.7:41057 on port 1883.
+1756425849: New client connected from 172.22.0.7:41057 as auto-F7171C0D-FE45-FB09-15D0-F92428A17450 (p2, c1, k60).
+1756425863: Client auto-28511548-F8B2-6E62-178E-635E2C423890 disconnected.
+1756425864: New connection from 172.22.0.5:54155 on port 1883.
+1756425864: New client connected from 172.22.0.5:54155 as auto-233C3055-A3D8-4C9B-DA7F-94B184B01BB1 (p2, c1, k60).
+1756425878: Client auto-233C3055-A3D8-4C9B-DA7F-94B184B01BB1 disconnected.
+1756425879: New connection from 172.22.0.5:36435 on port 1883.
+1756425879: New client connected from 172.22.0.5:36435 as auto-C1223E63-2713-3EE2-2243-4FADC9E1FF5A (p2, c1, k60).
+1756425893: Client auto-C1223E63-2713-3EE2-2243-4FADC9E1FF5A disconnected.
+1756425893: Client auto-F7171C0D-FE45-FB09-15D0-F92428A17450 closed its connection.
+1756426240: mosquitto version 2.0.22 terminating
+1756426240: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756426253: mosquitto version 2.0.22 starting
+1756426253: Config loaded from /mosquitto/config/mosquitto.conf.
+1756426253: Opening ipv4 listen socket on port 1883.
+1756426253: Opening ipv6 listen socket on port 1883.
+1756426253: Opening websockets listen socket on port 9001.
+1756426253: mosquitto version 2.0.22 running
+1756426254: New connection from 172.22.0.5:56175 on port 1883.
+1756426254: New connection from 172.22.0.6:36263 on port 1883.
+1756426254: New client connected from 172.22.0.5:56175 as auto-7370273E-0351-6B34-0A19-C8F3641ECD1D (p2, c1, k60).
+1756426254: New client connected from 172.22.0.6:36263 as auto-64D57153-AB32-D110-E8A4-9204345393AE (p2, c1, k60).
+1756426269: Client auto-7370273E-0351-6B34-0A19-C8F3641ECD1D disconnected.
+1756426269: New connection from 172.22.0.5:53429 on port 1883.
+1756426269: New client connected from 172.22.0.5:53429 as auto-2A28F5A7-D08C-18BB-7768-7045F392BFFD (p2, c1, k60).
+1756426281: Client auto-2A28F5A7-D08C-18BB-7768-7045F392BFFD closed its connection.
+1756426283: Client auto-64D57153-AB32-D110-E8A4-9204345393AE closed its connection.
+1756426435: New connection from 172.22.0.5:58119 on port 1883.
+1756426435: New client connected from 172.22.0.5:58119 as auto-E0E5295D-D3D1-A752-F486-57E4FBB13CF4 (p2, c1, k60).
+1756426437: New connection from 172.22.0.6:44097 on port 1883.
+1756426437: New client connected from 172.22.0.6:44097 as auto-ADEA9F4D-0748-46AC-AEB6-0F25761A5D3A (p2, c1, k60).
+1756426449: Client auto-E0E5295D-D3D1-A752-F486-57E4FBB13CF4 disconnected.
+1756426450: New connection from 172.22.0.5:52453 on port 1883.
+1756426450: New client connected from 172.22.0.5:52453 as auto-C2157EC7-A09F-B94A-4F4A-8EB7D6932EA0 (p2, c1, k60).
+1756426455: Client auto-ADEA9F4D-0748-46AC-AEB6-0F25761A5D3A closed its connection.
+1756426464: Client auto-C2157EC7-A09F-B94A-4F4A-8EB7D6932EA0 disconnected.
+1756428054: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756429855: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756455984: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756456516: mosquitto version 2.0.22 terminating
+1756456516: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756456529: mosquitto version 2.0.22 starting
+1756456529: Config loaded from /mosquitto/config/mosquitto.conf.
+1756456529: Opening ipv4 listen socket on port 1883.
+1756456529: Opening ipv6 listen socket on port 1883.
+1756456529: Opening websockets listen socket on port 9001.
+1756456529: mosquitto version 2.0.22 running
+1756456530: New connection from 172.22.0.5:49249 on port 1883.
+1756456530: New client connected from 172.22.0.5:49249 as auto-1CA0A025-1C01-5750-D8F6-A3663528F88F (p2, c1, k60).
+1756456530: New connection from 172.22.0.6:48607 on port 1883.
+1756456530: New client connected from 172.22.0.6:48607 as auto-52D0510B-3F21-4201-72C2-4C06AD7C0D14 (p2, c1, k60).
+1756456544: Client auto-1CA0A025-1C01-5750-D8F6-A3663528F88F disconnected.
+1756456545: New connection from 172.22.0.5:43809 on port 1883.
+1756456545: New client connected from 172.22.0.5:43809 as auto-05937C72-FBD3-734F-3881-5809CF7FF35D (p2, c1, k60).
+1756456560: Client auto-05937C72-FBD3-734F-3881-5809CF7FF35D disconnected.
+1756456561: New connection from 172.22.0.5:40735 on port 1883.
+1756456561: New client connected from 172.22.0.5:40735 as auto-3D5DE496-C445-644B-3D41-4D9C8F4429FB (p2, c1, k60).
+1756456575: Client auto-3D5DE496-C445-644B-3D41-4D9C8F4429FB disconnected.
+1756456576: New connection from 172.22.0.5:43973 on port 1883.
+1756456576: New client connected from 172.22.0.5:43973 as auto-A7C9EE24-6B49-3BB9-400A-35D4E9820C3B (p2, c1, k60).
+1756456590: Client auto-A7C9EE24-6B49-3BB9-400A-35D4E9820C3B disconnected.
+1756456591: New connection from 172.22.0.5:48671 on port 1883.
+1756456591: New client connected from 172.22.0.5:48671 as auto-6ECF4192-EE25-B741-3BFD-03574BD7BAFE (p2, c1, k60).
+1756456605: Client auto-6ECF4192-EE25-B741-3BFD-03574BD7BAFE disconnected.
+1756456606: New connection from 172.22.0.5:34361 on port 1883.
+1756456606: New client connected from 172.22.0.5:34361 as auto-58474639-99B2-5990-922E-68BD6727AE64 (p2, c1, k60).
+1756456621: Client auto-58474639-99B2-5990-922E-68BD6727AE64 disconnected.
+1756456622: New connection from 172.22.0.5:34829 on port 1883.
+1756456622: New client connected from 172.22.0.5:34829 as auto-C0D33D55-2BA9-04AA-3655-90F77551F5FB (p2, c1, k60).
+1756456636: Client auto-C0D33D55-2BA9-04AA-3655-90F77551F5FB disconnected.
+1756456636: New connection from 172.22.0.5:45947 on port 1883.
+1756456636: New client connected from 172.22.0.5:45947 as auto-C731BEED-ABFC-064A-E100-193E9EA7063F (p2, c1, k60).
+1756456651: Client auto-C731BEED-ABFC-064A-E100-193E9EA7063F disconnected.
+1756456652: New connection from 172.22.0.5:50713 on port 1883.
+1756456652: New client connected from 172.22.0.5:50713 as auto-618B356C-D4E4-C61B-399E-333480C35AB9 (p2, c1, k60).
+1756456666: Client auto-618B356C-D4E4-C61B-399E-333480C35AB9 disconnected.
+1756456667: New connection from 172.22.0.5:46761 on port 1883.
+1756456667: New client connected from 172.22.0.5:46761 as auto-736861E2-C5E7-4080-ED54-F6CE76B63CFF (p2, c1, k60).
+1756456681: Client auto-736861E2-C5E7-4080-ED54-F6CE76B63CFF disconnected.
+1756456682: New connection from 172.22.0.5:52551 on port 1883.
+1756456682: New client connected from 172.22.0.5:52551 as auto-67DC6DBF-9AC9-090D-1891-8729FCDFCFA3 (p2, c1, k60).
+1756456696: Client auto-67DC6DBF-9AC9-090D-1891-8729FCDFCFA3 disconnected.
+1756456697: New connection from 172.22.0.5:52171 on port 1883.
+1756456697: New client connected from 172.22.0.5:52171 as auto-3B8B5434-D81B-FB42-A769-8B62BEEFA396 (p2, c1, k60).
+1756456711: Client auto-3B8B5434-D81B-FB42-A769-8B62BEEFA396 disconnected.
+1756456712: New connection from 172.22.0.5:47051 on port 1883.
+1756456712: New client connected from 172.22.0.5:47051 as auto-E60A9147-11F5-9D64-50F5-82CDCC5A218C (p2, c1, k60).
+1756456726: Client auto-E60A9147-11F5-9D64-50F5-82CDCC5A218C disconnected.
+1756456727: New connection from 172.22.0.5:38841 on port 1883.
+1756456727: New client connected from 172.22.0.5:38841 as auto-A19C81E3-A52B-E212-8B96-610087C18D3E (p2, c1, k60).
+1756456741: Client auto-A19C81E3-A52B-E212-8B96-610087C18D3E disconnected.
+1756456742: New connection from 172.22.0.5:59393 on port 1883.
+1756456742: New client connected from 172.22.0.5:59393 as auto-6D148856-9D7C-1BA5-46AF-34D9831E6EFB (p2, c1, k60).
+1756456756: Client auto-6D148856-9D7C-1BA5-46AF-34D9831E6EFB disconnected.
+1756456756: New connection from 172.22.0.5:47811 on port 1883.
+1756456756: New client connected from 172.22.0.5:47811 as auto-C5792951-909C-AEF1-3EF1-7BFDBA728B85 (p2, c1, k60).
+1756456771: Client auto-C5792951-909C-AEF1-3EF1-7BFDBA728B85 disconnected.
+1756456771: New connection from 172.22.0.5:36501 on port 1883.
+1756456771: New client connected from 172.22.0.5:36501 as auto-8B55B7D7-B673-45A1-8B44-57036730594B (p2, c1, k60).
+1756456786: Client auto-8B55B7D7-B673-45A1-8B44-57036730594B disconnected.
+1756456786: New connection from 172.22.0.5:34047 on port 1883.
+1756456786: New client connected from 172.22.0.5:34047 as auto-F962C47E-5263-F8FF-30AE-6EFB8EFB2A92 (p2, c1, k60).
+1756456801: Client auto-F962C47E-5263-F8FF-30AE-6EFB8EFB2A92 disconnected.
+1756456802: New connection from 172.22.0.5:38763 on port 1883.
+1756456802: New client connected from 172.22.0.5:38763 as auto-F33ED1DC-875D-6BBA-8648-939CEB73A910 (p2, c1, k60).
+1756456816: Client auto-F33ED1DC-875D-6BBA-8648-939CEB73A910 disconnected.
+1756456817: New connection from 172.22.0.5:38561 on port 1883.
+1756456817: New client connected from 172.22.0.5:38561 as auto-5C794EF0-116D-9722-996A-B09A38C918F6 (p2, c1, k60).
+1756456831: Client auto-5C794EF0-116D-9722-996A-B09A38C918F6 disconnected.
+1756456832: New connection from 172.22.0.5:40727 on port 1883.
+1756456832: New client connected from 172.22.0.5:40727 as auto-44AB69F4-9444-6108-C557-4D61B8A344F1 (p2, c1, k60).
+1756456846: Client auto-44AB69F4-9444-6108-C557-4D61B8A344F1 disconnected.
+1756456847: New connection from 172.22.0.5:43127 on port 1883.
+1756456847: New client connected from 172.22.0.5:43127 as auto-80FDEF55-BC30-D828-C5C4-FE01AE0621D9 (p2, c1, k60).
+1756456861: Client auto-80FDEF55-BC30-D828-C5C4-FE01AE0621D9 disconnected.
+1756456862: New connection from 172.22.0.5:54505 on port 1883.
+1756456862: New client connected from 172.22.0.5:54505 as auto-9EA0DB1B-EA0C-7810-2625-7797852BCFB6 (p2, c1, k60).
+1756456877: Client auto-9EA0DB1B-EA0C-7810-2625-7797852BCFB6 disconnected.
+1756456878: New connection from 172.22.0.5:40715 on port 1883.
+1756456878: New client connected from 172.22.0.5:40715 as auto-57BD3C66-1913-AFEB-5B46-C3A4851B0684 (p2, c1, k60).
+1756456892: Client auto-57BD3C66-1913-AFEB-5B46-C3A4851B0684 disconnected.
+1756456893: New connection from 172.22.0.5:35657 on port 1883.
+1756456893: New client connected from 172.22.0.5:35657 as auto-17401CDE-CED6-3261-9EC5-0B3552C0087C (p2, c1, k60).
+1756456907: Client auto-17401CDE-CED6-3261-9EC5-0B3552C0087C disconnected.
+1756456908: New connection from 172.22.0.5:45145 on port 1883.
+1756456908: New client connected from 172.22.0.5:45145 as auto-BBC8F69A-DB24-75EB-A783-36B5F6C6098D (p2, c1, k60).
+1756456922: Client auto-BBC8F69A-DB24-75EB-A783-36B5F6C6098D disconnected.
+1756456923: New connection from 172.22.0.5:58837 on port 1883.
+1756456923: New client connected from 172.22.0.5:58837 as auto-557325A4-B210-10CE-7877-4538C8C786E2 (p2, c1, k60).
+1756456937: Client auto-557325A4-B210-10CE-7877-4538C8C786E2 disconnected.
+1756456937: New connection from 172.22.0.5:56405 on port 1883.
+1756456937: New client connected from 172.22.0.5:56405 as auto-BD832BA7-BC68-A0A5-2017-E2B669F16515 (p2, c1, k60).
+1756456952: Client auto-BD832BA7-BC68-A0A5-2017-E2B669F16515 disconnected.
+1756456952: New connection from 172.22.0.5:52441 on port 1883.
+1756456952: New client connected from 172.22.0.5:52441 as auto-1F24BD4D-96D9-518D-A025-0EA82CA6A4E6 (p2, c1, k60).
+1756456967: Client auto-1F24BD4D-96D9-518D-A025-0EA82CA6A4E6 disconnected.
+1756456967: New connection from 172.22.0.5:59025 on port 1883.
+1756456967: New client connected from 172.22.0.5:59025 as auto-17B1AA41-638B-93A7-DC97-E24C4077EE7A (p2, c1, k60).
+1756456981: Client auto-17B1AA41-638B-93A7-DC97-E24C4077EE7A disconnected.
+1756456982: New connection from 172.22.0.5:49759 on port 1883.
+1756456982: New client connected from 172.22.0.5:49759 as auto-DCA76D8E-295A-4F14-B1FB-81B9C271C76A (p2, c1, k60).
+1756456996: Client auto-DCA76D8E-295A-4F14-B1FB-81B9C271C76A disconnected.
+1756456997: New connection from 172.22.0.5:51639 on port 1883.
+1756456997: New client connected from 172.22.0.5:51639 as auto-490C0361-578A-92EE-1A41-7E7A63F3F3FF (p2, c1, k60).
+1756457011: Client auto-490C0361-578A-92EE-1A41-7E7A63F3F3FF disconnected.
+1756457012: New connection from 172.22.0.5:32981 on port 1883.
+1756457012: New client connected from 172.22.0.5:32981 as auto-6D3397CA-C7B6-1A61-3C1F-8D62D5CACDB5 (p2, c1, k60).
+1756457026: Client auto-6D3397CA-C7B6-1A61-3C1F-8D62D5CACDB5 disconnected.
+1756457027: New connection from 172.22.0.5:53289 on port 1883.
+1756457027: New client connected from 172.22.0.5:53289 as auto-99EEEED6-3B50-EF2B-B3FA-42E87CD47FE8 (p2, c1, k60).
+1756457041: Client auto-99EEEED6-3B50-EF2B-B3FA-42E87CD47FE8 disconnected.
+1756457042: New connection from 172.22.0.5:60391 on port 1883.
+1756457042: New client connected from 172.22.0.5:60391 as auto-006E2FCF-C9A7-BB98-B93B-EE874E27E640 (p2, c1, k60).
+1756457056: Client auto-006E2FCF-C9A7-BB98-B93B-EE874E27E640 disconnected.
+1756457056: New connection from 172.22.0.5:33457 on port 1883.
+1756457056: New client connected from 172.22.0.5:33457 as auto-706990D3-88EF-6866-F8FC-3C11DE487A96 (p2, c1, k60).
+1756457071: Client auto-706990D3-88EF-6866-F8FC-3C11DE487A96 disconnected.
+1756457071: New connection from 172.22.0.5:49957 on port 1883.
+1756457071: New client connected from 172.22.0.5:49957 as auto-264E7CDA-B33E-588E-0970-F2A2331F2075 (p2, c1, k60).
+1756457086: Client auto-264E7CDA-B33E-588E-0970-F2A2331F2075 disconnected.
+1756457086: New connection from 172.22.0.5:38949 on port 1883.
+1756457086: New client connected from 172.22.0.5:38949 as auto-147502D0-554E-3C32-0EE0-B3734044E3B0 (p2, c1, k60).
+1756457100: Client auto-147502D0-554E-3C32-0EE0-B3734044E3B0 disconnected.
+1756457101: New connection from 172.22.0.5:58847 on port 1883.
+1756457101: New client connected from 172.22.0.5:58847 as auto-CF1025EB-6FB2-1E3E-EC1D-12C91AB0ACAD (p2, c1, k60).
+1756457115: Client auto-CF1025EB-6FB2-1E3E-EC1D-12C91AB0ACAD disconnected.
+1756457116: New connection from 172.22.0.5:35875 on port 1883.
+1756457116: New client connected from 172.22.0.5:35875 as auto-01632836-0FF8-DBDB-3E81-C69D4BE6F3F2 (p2, c1, k60).
+1756457130: Client auto-01632836-0FF8-DBDB-3E81-C69D4BE6F3F2 disconnected.
+1756457131: New connection from 172.22.0.5:54261 on port 1883.
+1756457131: New client connected from 172.22.0.5:54261 as auto-C56C7A76-9A88-2A5D-7264-9A2699E65ECB (p2, c1, k60).
+1756457145: Client auto-C56C7A76-9A88-2A5D-7264-9A2699E65ECB disconnected.
+1756457146: New connection from 172.22.0.5:39579 on port 1883.
+1756457146: New client connected from 172.22.0.5:39579 as auto-E44A8D2A-958C-C745-C070-B3382A96943E (p2, c1, k60).
+1756457160: Client auto-E44A8D2A-958C-C745-C070-B3382A96943E disconnected.
+1756457161: New connection from 172.22.0.5:57873 on port 1883.
+1756457161: New client connected from 172.22.0.5:57873 as auto-5BC29740-6269-60C1-9330-88AC67B139A2 (p2, c1, k60).
+1756457175: Client auto-5BC29740-6269-60C1-9330-88AC67B139A2 disconnected.
+1756457176: New connection from 172.22.0.5:53609 on port 1883.
+1756457176: New client connected from 172.22.0.5:53609 as auto-B85FAB43-068C-1BF3-B241-4F1B2F3A277A (p2, c1, k60).
+1756457190: Client auto-B85FAB43-068C-1BF3-B241-4F1B2F3A277A disconnected.
+1756457191: New connection from 172.22.0.5:32923 on port 1883.
+1756457191: New client connected from 172.22.0.5:32923 as auto-2EC4A27E-EC47-5E47-196A-3A932ED48D10 (p2, c1, k60).
+1756457205: Client auto-2EC4A27E-EC47-5E47-196A-3A932ED48D10 disconnected.
+1756457205: New connection from 172.22.0.5:42829 on port 1883.
+1756457205: New client connected from 172.22.0.5:42829 as auto-7C9FB966-9659-D1D0-239F-533351EDB40B (p2, c1, k60).
+1756457220: Client auto-7C9FB966-9659-D1D0-239F-533351EDB40B disconnected.
+1756457220: New connection from 172.22.0.5:58705 on port 1883.
+1756457220: New client connected from 172.22.0.5:58705 as auto-3C0FE5BD-7A19-7FF3-5F6A-4E4B1D341046 (p2, c1, k60).
+1756457235: Client auto-3C0FE5BD-7A19-7FF3-5F6A-4E4B1D341046 disconnected.
+1756457235: New connection from 172.22.0.5:57141 on port 1883.
+1756457235: New client connected from 172.22.0.5:57141 as auto-8EF73E10-F012-5808-48F8-1B4B58345772 (p2, c1, k60).
+1756457249: Client auto-8EF73E10-F012-5808-48F8-1B4B58345772 disconnected.
+1756457250: New connection from 172.22.0.5:53179 on port 1883.
+1756457250: New client connected from 172.22.0.5:53179 as auto-0227068F-AAA7-BDD7-F4E8-A57DF09A0198 (p2, c1, k60).
+1756457264: Client auto-0227068F-AAA7-BDD7-F4E8-A57DF09A0198 disconnected.
+1756457265: New connection from 172.22.0.5:33439 on port 1883.
+1756457265: New client connected from 172.22.0.5:33439 as auto-AD71C731-0750-EA43-D180-756D9BB9CBA6 (p2, c1, k60).
+1756457279: Client auto-AD71C731-0750-EA43-D180-756D9BB9CBA6 disconnected.
+1756457280: New connection from 172.22.0.5:47925 on port 1883.
+1756457280: New client connected from 172.22.0.5:47925 as auto-810235C4-0AFF-10FD-20F8-65FC36C50355 (p2, c1, k60).
+1756457294: Client auto-810235C4-0AFF-10FD-20F8-65FC36C50355 disconnected.
+1756457295: New connection from 172.22.0.5:39397 on port 1883.
+1756457295: New client connected from 172.22.0.5:39397 as auto-7F2095A1-E845-5541-7C49-C13D6F867B1D (p2, c1, k60).
+1756457309: Client auto-7F2095A1-E845-5541-7C49-C13D6F867B1D disconnected.
+1756457310: New connection from 172.22.0.5:55511 on port 1883.
+1756457310: New client connected from 172.22.0.5:55511 as auto-BB2D3DAE-8648-4093-6702-75D4B3B75F7C (p2, c1, k60).
+1756457324: Client auto-BB2D3DAE-8648-4093-6702-75D4B3B75F7C disconnected.
+1756457324: New connection from 172.22.0.5:45541 on port 1883.
+1756457324: New client connected from 172.22.0.5:45541 as auto-07F60D6F-EAAE-99E7-B763-52FC523622D4 (p2, c1, k60).
+1756457339: Client auto-07F60D6F-EAAE-99E7-B763-52FC523622D4 disconnected.
+1756457339: New connection from 172.22.0.5:33829 on port 1883.
+1756457339: New client connected from 172.22.0.5:33829 as auto-F65F4C52-C0E9-BC61-6589-A28BCFD4FBB0 (p2, c1, k60).
+1756457354: Client auto-F65F4C52-C0E9-BC61-6589-A28BCFD4FBB0 disconnected.
+1756457354: New connection from 172.22.0.5:49461 on port 1883.
+1756457354: New client connected from 172.22.0.5:49461 as auto-E9CDDF9B-BC5C-047E-7053-A240C03415B3 (p2, c1, k60).
+1756457368: Client auto-E9CDDF9B-BC5C-047E-7053-A240C03415B3 disconnected.
+1756457369: New connection from 172.22.0.5:55851 on port 1883.
+1756457369: New client connected from 172.22.0.5:55851 as auto-26F293AE-8324-DF6A-A7FD-F93A58CDC362 (p2, c1, k60).
+1756457383: Client auto-26F293AE-8324-DF6A-A7FD-F93A58CDC362 disconnected.
+1756457384: New connection from 172.22.0.5:51751 on port 1883.
+1756457384: New client connected from 172.22.0.5:51751 as auto-E86C4C42-1FF3-7AD1-656A-2F3D407F4FAA (p2, c1, k60).
+1756457398: Client auto-E86C4C42-1FF3-7AD1-656A-2F3D407F4FAA disconnected.
+1756457399: New connection from 172.22.0.5:34581 on port 1883.
+1756457399: New client connected from 172.22.0.5:34581 as auto-D7F6156A-FC37-15FC-7295-22894F54B3DE (p2, c1, k60).
+1756457413: Client auto-D7F6156A-FC37-15FC-7295-22894F54B3DE disconnected.
+1756457414: New connection from 172.22.0.5:34201 on port 1883.
+1756457414: New client connected from 172.22.0.5:34201 as auto-EDFDCBE9-3692-0B8A-7817-2E7B727D44FE (p2, c1, k60).
+1756457428: Client auto-EDFDCBE9-3692-0B8A-7817-2E7B727D44FE disconnected.
+1756457429: New connection from 172.22.0.5:56099 on port 1883.
+1756457429: New client connected from 172.22.0.5:56099 as auto-E589819B-95C2-D668-39A7-31E3D76779EA (p2, c1, k60).
+1756457443: Client auto-E589819B-95C2-D668-39A7-31E3D76779EA disconnected.
+1756457444: New connection from 172.22.0.5:42273 on port 1883.
+1756457444: New client connected from 172.22.0.5:42273 as auto-2F160B47-9A88-60C5-DE7E-6BD007F43223 (p2, c1, k60).
+1756457458: Client auto-2F160B47-9A88-60C5-DE7E-6BD007F43223 disconnected.
+1756457458: New connection from 172.22.0.5:46385 on port 1883.
+1756457458: New client connected from 172.22.0.5:46385 as auto-9AE53F3C-A3AC-C159-9B30-1D4D152BD7D9 (p2, c1, k60).
+1756457473: Client auto-9AE53F3C-A3AC-C159-9B30-1D4D152BD7D9 disconnected.
+1756457473: New connection from 172.22.0.5:45891 on port 1883.
+1756457473: New client connected from 172.22.0.5:45891 as auto-A8CC21FC-ECC2-69FA-0DB7-B029E117C269 (p2, c1, k60).
+1756457488: Client auto-A8CC21FC-ECC2-69FA-0DB7-B029E117C269 disconnected.
+1756457488: New connection from 172.22.0.5:52825 on port 1883.
+1756457488: New client connected from 172.22.0.5:52825 as auto-2B45F7BB-7DD0-6031-E2FB-13B900C27A5E (p2, c1, k60).
+1756457502: Client auto-2B45F7BB-7DD0-6031-E2FB-13B900C27A5E disconnected.
+1756457503: New connection from 172.22.0.5:53165 on port 1883.
+1756457503: New client connected from 172.22.0.5:53165 as auto-7F81759A-82DB-35D1-93E0-8F08BFCE7D4D (p2, c1, k60).
+1756457517: Client auto-7F81759A-82DB-35D1-93E0-8F08BFCE7D4D disconnected.
+1756457518: New connection from 172.22.0.5:58879 on port 1883.
+1756457518: New client connected from 172.22.0.5:58879 as auto-141ACC7B-4E8A-A469-1A96-ED5D9286D3A7 (p2, c1, k60).
+1756457532: Client auto-141ACC7B-4E8A-A469-1A96-ED5D9286D3A7 disconnected.
+1756457533: New connection from 172.22.0.5:55877 on port 1883.
+1756457533: New client connected from 172.22.0.5:55877 as auto-574C993C-8B76-7998-BD48-64F872913D6E (p2, c1, k60).
+1756457548: Client auto-574C993C-8B76-7998-BD48-64F872913D6E disconnected.
+1756457548: New connection from 172.22.0.5:47997 on port 1883.
+1756457548: New client connected from 172.22.0.5:47997 as auto-50EFBC4D-3B83-8BC4-B564-37E22805832D (p2, c1, k60).
+1756457563: Client auto-50EFBC4D-3B83-8BC4-B564-37E22805832D disconnected.
+1756457563: New connection from 172.22.0.5:58867 on port 1883.
+1756457563: New client connected from 172.22.0.5:58867 as auto-E7D6EAEA-3BA3-525A-D47D-68CBE13288CF (p2, c1, k60).
+1756457577: Client auto-E7D6EAEA-3BA3-525A-D47D-68CBE13288CF disconnected.
+1756457578: New connection from 172.22.0.5:59639 on port 1883.
+1756457578: New client connected from 172.22.0.5:59639 as auto-CE027C58-CB23-AD92-733F-C6FE90C90912 (p2, c1, k60).
+1756457593: Client auto-CE027C58-CB23-AD92-733F-C6FE90C90912 disconnected.
+1756457594: New connection from 172.22.0.5:48843 on port 1883.
+1756457594: New client connected from 172.22.0.5:48843 as auto-067D3200-FF3A-811A-A1F0-8FECE7A92BD2 (p2, c1, k60).
+1756457608: Client auto-067D3200-FF3A-811A-A1F0-8FECE7A92BD2 disconnected.
+1756457609: New connection from 172.22.0.5:47669 on port 1883.
+1756457609: New client connected from 172.22.0.5:47669 as auto-379E9663-B9D0-6CDF-5438-860410595233 (p2, c1, k60).
+1756457623: Client auto-379E9663-B9D0-6CDF-5438-860410595233 disconnected.
+1756457624: New connection from 172.22.0.5:42023 on port 1883.
+1756457624: New client connected from 172.22.0.5:42023 as auto-3397AE9D-893B-F010-94DC-2F7258621CA5 (p2, c1, k60).
+1756457638: Client auto-3397AE9D-893B-F010-94DC-2F7258621CA5 disconnected.
+1756457639: New connection from 172.22.0.5:39945 on port 1883.
+1756457639: New client connected from 172.22.0.5:39945 as auto-B6C22E94-1CC4-269F-4DCC-2950C3AEB038 (p2, c1, k60).
+1756457654: Client auto-B6C22E94-1CC4-269F-4DCC-2950C3AEB038 disconnected.
+1756457655: New connection from 172.22.0.5:51099 on port 1883.
+1756457655: New client connected from 172.22.0.5:51099 as auto-B2F93242-1D7F-7D0F-884F-BB359F36B608 (p2, c1, k60).
+1756457669: Client auto-B2F93242-1D7F-7D0F-884F-BB359F36B608 disconnected.
+1756457669: New connection from 172.22.0.5:43437 on port 1883.
+1756457669: New client connected from 172.22.0.5:43437 as auto-8F543500-74C0-2FF1-169E-259690DC72B9 (p2, c1, k60).
+1756457684: Client auto-8F543500-74C0-2FF1-169E-259690DC72B9 disconnected.
+1756457684: New connection from 172.22.0.5:58071 on port 1883.
+1756457684: New client connected from 172.22.0.5:58071 as auto-37AB3133-1BC1-4833-BEC9-F2ADC9AF750F (p2, c1, k60).
+1756457699: Client auto-37AB3133-1BC1-4833-BEC9-F2ADC9AF750F disconnected.
+1756457699: New connection from 172.22.0.5:33181 on port 1883.
+1756457699: New client connected from 172.22.0.5:33181 as auto-1C6CBEA5-5FAA-A2E6-D2EA-03655A2ABB46 (p2, c1, k60).
+1756457713: Client auto-1C6CBEA5-5FAA-A2E6-D2EA-03655A2ABB46 disconnected.
+1756457714: New connection from 172.22.0.5:39343 on port 1883.
+1756457714: New client connected from 172.22.0.5:39343 as auto-CAA20313-00B9-724E-9C91-8434FF2D5F0C (p2, c1, k60).
+1756457728: Client auto-CAA20313-00B9-724E-9C91-8434FF2D5F0C disconnected.
+1756457729: New connection from 172.22.0.5:52549 on port 1883.
+1756457729: New client connected from 172.22.0.5:52549 as auto-C6FE8035-E1A1-36E1-F1D2-32498EDB1CF3 (p2, c1, k60).
+1756457743: Client auto-C6FE8035-E1A1-36E1-F1D2-32498EDB1CF3 disconnected.
+1756457744: New connection from 172.22.0.5:39929 on port 1883.
+1756457744: New client connected from 172.22.0.5:39929 as auto-B2E2A42C-DA1E-A2D0-4F4C-A95B87EC502E (p2, c1, k60).
+1756457758: Client auto-B2E2A42C-DA1E-A2D0-4F4C-A95B87EC502E disconnected.
+1756457759: New connection from 172.22.0.5:48223 on port 1883.
+1756457759: New client connected from 172.22.0.5:48223 as auto-E1E02244-3E52-E45E-0971-79DC4E6FD03E (p2, c1, k60).
+1756457773: Client auto-E1E02244-3E52-E45E-0971-79DC4E6FD03E disconnected.
+1756457774: New connection from 172.22.0.5:44187 on port 1883.
+1756457774: New client connected from 172.22.0.5:44187 as auto-C345618B-7C3F-ACD7-B9A5-F2141F06F8FE (p2, c1, k60).
+1756457788: Client auto-C345618B-7C3F-ACD7-B9A5-F2141F06F8FE disconnected.
+1756457788: New connection from 172.22.0.5:58027 on port 1883.
+1756457788: New client connected from 172.22.0.5:58027 as auto-48F9C3E8-5BC2-7E6E-D300-C2F8476E2B76 (p2, c1, k60).
+1756457803: Client auto-48F9C3E8-5BC2-7E6E-D300-C2F8476E2B76 disconnected.
+1756457803: New connection from 172.22.0.5:38557 on port 1883.
+1756457803: New client connected from 172.22.0.5:38557 as auto-A35AE379-AFFB-26C7-95AB-FEC43C213CCE (p2, c1, k60).
+1756457818: Client auto-A35AE379-AFFB-26C7-95AB-FEC43C213CCE disconnected.
+1756457818: New connection from 172.22.0.5:56521 on port 1883.
+1756457818: New client connected from 172.22.0.5:56521 as auto-1BEE8D92-A52A-240E-E470-6499E1C8C7E2 (p2, c1, k60).
+1756457832: Client auto-1BEE8D92-A52A-240E-E470-6499E1C8C7E2 disconnected.
+1756457833: New connection from 172.22.0.5:52413 on port 1883.
+1756457833: New client connected from 172.22.0.5:52413 as auto-CF674171-CDCC-9D7B-4B3F-6DA46814F4E0 (p2, c1, k60).
+1756457847: Client auto-CF674171-CDCC-9D7B-4B3F-6DA46814F4E0 disconnected.
+1756457848: New connection from 172.22.0.5:36673 on port 1883.
+1756457848: New client connected from 172.22.0.5:36673 as auto-ED4D1408-5F02-5221-2A68-86CE1CAEC4C1 (p2, c1, k60).
+1756457862: Client auto-ED4D1408-5F02-5221-2A68-86CE1CAEC4C1 disconnected.
+1756457863: New connection from 172.22.0.5:45923 on port 1883.
+1756457863: New client connected from 172.22.0.5:45923 as auto-4170A1AF-2621-E9E0-6A9E-467BF7345656 (p2, c1, k60).
+1756457877: Client auto-4170A1AF-2621-E9E0-6A9E-467BF7345656 disconnected.
+1756457878: New connection from 172.22.0.5:49477 on port 1883.
+1756457878: New client connected from 172.22.0.5:49477 as auto-0BE6D420-F25F-48A6-8954-4E5BFB767E33 (p2, c1, k60).
+1756457892: Client auto-0BE6D420-F25F-48A6-8954-4E5BFB767E33 disconnected.
+1756457900: Client auto-52D0510B-3F21-4201-72C2-4C06AD7C0D14 closed its connection.
+1756457900: mosquitto version 2.0.22 terminating
+1756457900: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756460648: mosquitto version 2.0.22 starting
+1756460648: Config loaded from /mosquitto/config/mosquitto.conf.
+1756460648: Opening ipv4 listen socket on port 1883.
+1756460648: Opening ipv6 listen socket on port 1883.
+1756460648: Opening websockets listen socket on port 9001.
+1756460648: mosquitto version 2.0.22 running
+1756460650: New connection from 172.22.0.6:42135 on port 1883.
+1756460650: New client connected from 172.22.0.6:42135 as auto-4268A4D1-DCE7-EF12-AD3D-6CD01E6A25B5 (p2, c1, k60).
+1756460650: New connection from 172.22.0.7:34103 on port 1883.
+1756460650: New client connected from 172.22.0.7:34103 as auto-0D5B9CEF-A192-F6CB-5C81-581A67737380 (p2, c1, k60).
+1756460664: Client auto-4268A4D1-DCE7-EF12-AD3D-6CD01E6A25B5 disconnected.
+1756460666: New connection from 172.22.0.6:47803 on port 1883.
+1756460666: New client connected from 172.22.0.6:47803 as auto-AF81E31D-2B2E-08DC-D589-E8402C651956 (p2, c1, k60).
+1756460680: Client auto-AF81E31D-2B2E-08DC-D589-E8402C651956 disconnected.
+1756460681: New connection from 172.22.0.6:46157 on port 1883.
+1756460681: New client connected from 172.22.0.6:46157 as auto-F08E94A1-CF38-0176-4847-0C0FE8299587 (p2, c1, k60).
+1756460696: Client auto-F08E94A1-CF38-0176-4847-0C0FE8299587 disconnected.
+1756460697: New connection from 172.22.0.6:44265 on port 1883.
+1756460697: New client connected from 172.22.0.6:44265 as auto-522A9110-C68F-DA2B-C6D2-4B728E077364 (p2, c1, k60).
+1756460711: Client auto-522A9110-C68F-DA2B-C6D2-4B728E077364 disconnected.
+1756460711: New connection from 172.22.0.6:35315 on port 1883.
+1756460711: New client connected from 172.22.0.6:35315 as auto-8448987A-9A31-1662-3AB9-602EE8A50F18 (p2, c1, k60).
+1756460726: Client auto-8448987A-9A31-1662-3AB9-602EE8A50F18 disconnected.
+1756460726: New connection from 172.22.0.6:45437 on port 1883.
+1756460726: New client connected from 172.22.0.6:45437 as auto-D04777BF-419A-F24C-4987-0AECCCFBDBC7 (p2, c1, k60).
+1756460741: Client auto-D04777BF-419A-F24C-4987-0AECCCFBDBC7 disconnected.
+1756460741: New connection from 172.22.0.6:48015 on port 1883.
+1756460741: New client connected from 172.22.0.6:48015 as auto-842796FC-62E7-9016-463B-FC93BE35ACF6 (p2, c1, k60).
+1756460745: Client auto-0D5B9CEF-A192-F6CB-5C81-581A67737380 closed its connection.
+1756460756: Client auto-842796FC-62E7-9016-463B-FC93BE35ACF6 disconnected.
+1756460756: New connection from 172.22.0.6:40095 on port 1883.
+1756460756: New client connected from 172.22.0.6:40095 as auto-963190BD-9374-4D9B-3181-0A6E78ED810B (p2, c1, k60).
+1756460771: Client auto-963190BD-9374-4D9B-3181-0A6E78ED810B disconnected.
+1756460771: New connection from 172.22.0.2:46405 on port 1883.
+1756460771: New client connected from 172.22.0.2:46405 as auto-94B5550A-AD49-2859-E9F1-D00D92965D43 (p2, c1, k60).
+1756460785: Client auto-94B5550A-AD49-2859-E9F1-D00D92965D43 disconnected.
+1756460787: New connection from 172.22.0.2:48793 on port 1883.
+1756460787: New client connected from 172.22.0.2:48793 as auto-070A7153-4868-E12F-8C25-B9F81790BCC4 (p2, c1, k60).
+1756460801: Client auto-070A7153-4868-E12F-8C25-B9F81790BCC4 disconnected.
+1756460802: New connection from 172.22.0.2:33435 on port 1883.
+1756460802: New client connected from 172.22.0.2:33435 as auto-ECCAF9F7-E7E5-4380-092E-C8524C8D4BB8 (p2, c1, k60).
+1756460816: Client auto-ECCAF9F7-E7E5-4380-092E-C8524C8D4BB8 disconnected.
+1756460817: New connection from 172.22.0.2:44663 on port 1883.
+1756460817: New client connected from 172.22.0.2:44663 as auto-6C30F879-15B7-C928-B39C-7724310661A8 (p2, c1, k60).
+1756460831: Client auto-6C30F879-15B7-C928-B39C-7724310661A8 disconnected.
+1756460832: New connection from 172.22.0.2:54891 on port 1883.
+1756460832: New client connected from 172.22.0.2:54891 as auto-51A5B994-D2DC-08B0-5125-D014F6B85FE5 (p2, c1, k60).
+1756460846: Client auto-51A5B994-D2DC-08B0-5125-D014F6B85FE5 disconnected.
+1756460847: New connection from 172.22.0.2:40123 on port 1883.
+1756460847: New client connected from 172.22.0.2:40123 as auto-EA277124-BAC0-0FE7-2479-EDADD9BF51EE (p2, c1, k60).
+1756460861: Client auto-EA277124-BAC0-0FE7-2479-EDADD9BF51EE disconnected.
+1756460862: New connection from 172.22.0.2:50863 on port 1883.
+1756460862: New client connected from 172.22.0.2:50863 as auto-93007CC2-CBE1-505D-3769-9B8761590FA0 (p2, c1, k60).
+1756460876: Client auto-93007CC2-CBE1-505D-3769-9B8761590FA0 disconnected.
+1756460876: New connection from 172.22.0.2:53841 on port 1883.
+1756460876: New client connected from 172.22.0.2:53841 as auto-55ABB6E6-C0BF-05FA-6695-0C0A2400E02A (p2, c1, k60).
+1756460891: Client auto-55ABB6E6-C0BF-05FA-6695-0C0A2400E02A disconnected.
+1756460891: New connection from 172.22.0.2:59511 on port 1883.
+1756460891: New client connected from 172.22.0.2:59511 as auto-F0D7E76F-A642-2F0D-04C4-FF534110A84E (p2, c1, k60).
+1756460906: Client auto-F0D7E76F-A642-2F0D-04C4-FF534110A84E disconnected.
+1756460907: New connection from 172.22.0.2:35909 on port 1883.
+1756460907: New client connected from 172.22.0.2:35909 as auto-C675EC9F-4A83-54D9-EF61-2D55A80E26B9 (p2, c1, k60).
+1756460921: Client auto-C675EC9F-4A83-54D9-EF61-2D55A80E26B9 disconnected.
+1756460922: New connection from 172.22.0.2:36473 on port 1883.
+1756460922: New client connected from 172.22.0.2:36473 as auto-841CB5B1-72CD-481E-2101-06F739764D02 (p2, c1, k60).
+1756460936: Client auto-841CB5B1-72CD-481E-2101-06F739764D02 disconnected.
+1756460937: New connection from 172.22.0.2:42199 on port 1883.
+1756460937: New client connected from 172.22.0.2:42199 as auto-12989550-4BEB-1116-6674-BBC5B98B62A4 (p2, c1, k60).
+1756460951: Client auto-12989550-4BEB-1116-6674-BBC5B98B62A4 disconnected.
+1756460952: New connection from 172.22.0.2:45735 on port 1883.
+1756460952: New client connected from 172.22.0.2:45735 as auto-36D99F07-7C69-466F-F06D-6E78CD0B9CE9 (p2, c1, k60).
+1756460966: Client auto-36D99F07-7C69-466F-F06D-6E78CD0B9CE9 disconnected.
+1756460967: New connection from 172.22.0.2:40363 on port 1883.
+1756460967: New client connected from 172.22.0.2:40363 as auto-21EF3E8F-97A4-2CAC-8FC2-831FA7D289AC (p2, c1, k60).
+1756460981: Client auto-21EF3E8F-97A4-2CAC-8FC2-831FA7D289AC disconnected.
+1756460982: New connection from 172.22.0.2:41713 on port 1883.
+1756460982: New client connected from 172.22.0.2:41713 as auto-74B8C6FA-3CC5-EDA1-2B79-319BD0419ECB (p2, c1, k60).
+1756460997: Client auto-74B8C6FA-3CC5-EDA1-2B79-319BD0419ECB disconnected.
+1756460998: New connection from 172.22.0.2:58699 on port 1883.
+1756460998: New client connected from 172.22.0.2:58699 as auto-182EC2FC-4129-B6C4-5B7D-2A5508DD3046 (p2, c1, k60).
+1756461012: Client auto-182EC2FC-4129-B6C4-5B7D-2A5508DD3046 disconnected.
+1756461012: New connection from 172.22.0.2:38319 on port 1883.
+1756461012: New client connected from 172.22.0.2:38319 as auto-B20A1675-687A-E482-9592-84D610520DF2 (p2, c1, k60).
+1756461027: Client auto-B20A1675-687A-E482-9592-84D610520DF2 disconnected.
+1756461027: New connection from 172.22.0.2:34417 on port 1883.
+1756461027: New client connected from 172.22.0.2:34417 as auto-79D52A84-A05A-35A0-5017-38B78C99F9F7 (p2, c1, k60).
+1756461042: Client auto-79D52A84-A05A-35A0-5017-38B78C99F9F7 disconnected.
+1756461042: New connection from 172.22.0.2:39951 on port 1883.
+1756461042: New client connected from 172.22.0.2:39951 as auto-196A181D-45B1-0DE5-5179-61560DAE1951 (p2, c1, k60).
+1756461056: Client auto-196A181D-45B1-0DE5-5179-61560DAE1951 disconnected.
+1756461063: mosquitto version 2.0.22 terminating
+1756461063: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756461095: mosquitto version 2.0.22 starting
+1756461095: Config loaded from /mosquitto/config/mosquitto.conf.
+1756461095: Opening ipv4 listen socket on port 1883.
+1756461095: Opening ipv6 listen socket on port 1883.
+1756461095: Opening websockets listen socket on port 9001.
+1756461095: mosquitto version 2.0.22 running
+1756461096: New connection from 172.22.0.6:55501 on port 1883.
+1756461096: New client connected from 172.22.0.6:55501 as auto-AD4E02CE-6D87-9D50-756B-DABD274791FE (p2, c1, k60).
+1756461096: New connection from 172.22.0.8:36889 on port 1883.
+1756461096: New client connected from 172.22.0.8:36889 as auto-DC93279C-8E86-F463-DFF8-D803C49F24D1 (p2, c1, k60).
+1756461110: Client auto-AD4E02CE-6D87-9D50-756B-DABD274791FE disconnected.
+1756461111: New connection from 172.22.0.6:43853 on port 1883.
+1756461111: New client connected from 172.22.0.6:43853 as auto-A2E74DAE-6442-D19C-6579-AA391675818D (p2, c1, k60).
+1756461125: Client auto-A2E74DAE-6442-D19C-6579-AA391675818D disconnected.
+1756461126: New connection from 172.22.0.6:38225 on port 1883.
+1756461126: New client connected from 172.22.0.6:38225 as auto-E809685D-C148-0153-76F0-BEDC92AEF42D (p2, c1, k60).
+1756461127: Client auto-DC93279C-8E86-F463-DFF8-D803C49F24D1 closed its connection.
+1756461140: Client auto-E809685D-C148-0153-76F0-BEDC92AEF42D disconnected.
+1756461141: New connection from 172.22.0.4:37575 on port 1883.
+1756461141: New client connected from 172.22.0.4:37575 as auto-CD694AD2-5641-B97D-E451-65E5C2B120CB (p2, c1, k60).
+1756461155: Client auto-CD694AD2-5641-B97D-E451-65E5C2B120CB disconnected.
+1756461156: New connection from 172.22.0.4:59175 on port 1883.
+1756461156: New client connected from 172.22.0.4:59175 as auto-D2194FCE-AB2D-C11F-7D39-9EE1C8F005D0 (p2, c1, k60).
+1756461170: Client auto-D2194FCE-AB2D-C11F-7D39-9EE1C8F005D0 disconnected.
+1756461171: New connection from 172.22.0.4:54815 on port 1883.
+1756461171: New client connected from 172.22.0.4:54815 as auto-9B0E460D-1C19-9A94-C4AD-DA5D5B1E0337 (p2, c1, k60).
+1756461185: Client auto-9B0E460D-1C19-9A94-C4AD-DA5D5B1E0337 disconnected.
+1756461186: New connection from 172.22.0.4:51799 on port 1883.
+1756461186: New client connected from 172.22.0.4:51799 as auto-FF910B16-6640-B85B-78D6-76ECCF1B8282 (p2, c1, k60).
+1756461200: Client auto-FF910B16-6640-B85B-78D6-76ECCF1B8282 disconnected.
+1756461200: New connection from 172.22.0.4:39261 on port 1883.
+1756461200: New client connected from 172.22.0.4:39261 as auto-CEB5A4CC-D18E-01A4-D4DF-5C321F80F14F (p2, c1, k60).
+1756461215: Client auto-CEB5A4CC-D18E-01A4-D4DF-5C321F80F14F disconnected.
+1756461215: New connection from 172.22.0.4:34789 on port 1883.
+1756461215: New client connected from 172.22.0.4:34789 as auto-E199547D-DE88-4CD1-2BE0-65BE812AE079 (p2, c1, k60).
+1756461230: Client auto-E199547D-DE88-4CD1-2BE0-65BE812AE079 disconnected.
+1756461230: New connection from 172.22.0.4:42077 on port 1883.
+1756461230: New client connected from 172.22.0.4:42077 as auto-27846CAB-3F13-DF2B-A392-C1723EDCB6D9 (p2, c1, k60).
+1756461244: Client auto-27846CAB-3F13-DF2B-A392-C1723EDCB6D9 disconnected.
+1756461245: New connection from 172.22.0.4:45825 on port 1883.
+1756461245: New client connected from 172.22.0.4:45825 as auto-DEB24648-5848-092F-A4DA-30FB2B28EB31 (p2, c1, k60).
+1756461259: Client auto-DEB24648-5848-092F-A4DA-30FB2B28EB31 disconnected.
+1756461260: New connection from 172.22.0.4:46997 on port 1883.
+1756461260: New client connected from 172.22.0.4:46997 as auto-F30C5321-E392-E71D-E0C1-5FB631B9041B (p2, c1, k60).
+1756461274: Client auto-F30C5321-E392-E71D-E0C1-5FB631B9041B disconnected.
+1756461275: New connection from 172.22.0.4:56927 on port 1883.
+1756461275: New client connected from 172.22.0.4:56927 as auto-76B8AC39-A232-32B1-12FE-3354CB3E7CBC (p2, c1, k60).
+1756461289: Client auto-76B8AC39-A232-32B1-12FE-3354CB3E7CBC disconnected.
+1756461290: New connection from 172.22.0.4:43491 on port 1883.
+1756461290: New client connected from 172.22.0.4:43491 as auto-93D48B9F-F101-7304-0655-A7D4AB7CA6D3 (p2, c1, k60).
+1756461304: Client auto-93D48B9F-F101-7304-0655-A7D4AB7CA6D3 disconnected.
+1756461305: New connection from 172.22.0.4:41193 on port 1883.
+1756461305: New client connected from 172.22.0.4:41193 as auto-3C115BD2-521F-BEA7-6DE6-16FD74C83D32 (p2, c1, k60).
+1756461319: Client auto-3C115BD2-521F-BEA7-6DE6-16FD74C83D32 disconnected.
+1756461320: New connection from 172.22.0.4:44121 on port 1883.
+1756461320: New client connected from 172.22.0.4:44121 as auto-D8ECF6F3-48D9-4251-AADA-7FE7837E000D (p2, c1, k60).
+1756461334: Client auto-D8ECF6F3-48D9-4251-AADA-7FE7837E000D disconnected.
+1756461335: New connection from 172.22.0.4:45287 on port 1883.
+1756461335: New client connected from 172.22.0.4:45287 as auto-30DF130B-BFDE-932D-2F85-A6311C073C0B (p2, c1, k60).
+1756461349: Client auto-30DF130B-BFDE-932D-2F85-A6311C073C0B disconnected.
+1756461350: New connection from 172.22.0.4:41545 on port 1883.
+1756461350: New client connected from 172.22.0.4:41545 as auto-EB356AFA-1A68-013D-2AF8-F6A1B7148A09 (p2, c1, k60).
+1756461364: Client auto-EB356AFA-1A68-013D-2AF8-F6A1B7148A09 disconnected.
+1756461365: New connection from 172.22.0.4:56361 on port 1883.
+1756461365: New client connected from 172.22.0.4:56361 as auto-B031CE88-D162-1FF5-5D48-34CA6151D235 (p2, c1, k60).
+1756461379: Client auto-B031CE88-D162-1FF5-5D48-34CA6151D235 disconnected.
+1756461380: New connection from 172.22.0.4:53469 on port 1883.
+1756461380: New client connected from 172.22.0.4:53469 as auto-F13E2B3E-BE89-261C-7219-B0BE0C3C27B6 (p2, c1, k60).
+1756461395: Client auto-F13E2B3E-BE89-261C-7219-B0BE0C3C27B6 disconnected.
+1756461396: New connection from 172.22.0.4:34809 on port 1883.
+1756461396: New client connected from 172.22.0.4:34809 as auto-E9900544-CAC8-EFFE-0A3D-3B2151C060D3 (p2, c1, k60).
+1756461410: Client auto-E9900544-CAC8-EFFE-0A3D-3B2151C060D3 disconnected.
+1756461410: New connection from 172.22.0.4:59083 on port 1883.
+1756461410: New client connected from 172.22.0.4:59083 as auto-E736B112-7DF0-182E-82E5-5FE190FC6858 (p2, c1, k60).
+1756461425: Client auto-E736B112-7DF0-182E-82E5-5FE190FC6858 disconnected.
+1756461425: New connection from 172.22.0.4:48637 on port 1883.
+1756461425: New client connected from 172.22.0.4:48637 as auto-8EEF3B9F-A0C9-4369-AAE6-B1B9676C349B (p2, c1, k60).
+1756461440: Client auto-8EEF3B9F-A0C9-4369-AAE6-B1B9676C349B disconnected.
+1756461440: New connection from 172.22.0.4:35035 on port 1883.
+1756461440: New client connected from 172.22.0.4:35035 as auto-0F81DD51-996C-1A27-1461-124472CB775A (p2, c1, k60).
+1756461454: Client auto-0F81DD51-996C-1A27-1461-124472CB775A disconnected.
+1756461455: New connection from 172.22.0.4:48805 on port 1883.
+1756461455: New client connected from 172.22.0.4:48805 as auto-F4DAE3CD-CD06-CB4D-AF63-B16C732FC137 (p2, c1, k60).
+1756461469: Client auto-F4DAE3CD-CD06-CB4D-AF63-B16C732FC137 disconnected.
+1756461470: New connection from 172.22.0.4:48055 on port 1883.
+1756461470: New client connected from 172.22.0.4:48055 as auto-45548A82-5561-192A-639C-132C62A9BD72 (p2, c1, k60).
+1756461484: Client auto-45548A82-5561-192A-639C-132C62A9BD72 disconnected.
+1756461485: New connection from 172.22.0.4:59639 on port 1883.
+1756461485: New client connected from 172.22.0.4:59639 as auto-35D4F558-A2B7-42DB-BA6D-46109CB1C4B8 (p2, c1, k60).
+1756461499: Client auto-35D4F558-A2B7-42DB-BA6D-46109CB1C4B8 disconnected.
+1756461500: New connection from 172.22.0.4:57539 on port 1883.
+1756461500: New client connected from 172.22.0.4:57539 as auto-F1C9ABFE-9DF6-59EF-1694-B3B2DD470AD3 (p2, c1, k60).
+1756461514: Client auto-F1C9ABFE-9DF6-59EF-1694-B3B2DD470AD3 disconnected.
+1756461515: New connection from 172.22.0.4:38011 on port 1883.
+1756461515: New client connected from 172.22.0.4:38011 as auto-A3AD1839-42F9-770F-5F7F-17858892FFD3 (p2, c1, k60).
+1756461529: Client auto-A3AD1839-42F9-770F-5F7F-17858892FFD3 disconnected.
+1756461529: New connection from 172.22.0.4:54553 on port 1883.
+1756461529: New client connected from 172.22.0.4:54553 as auto-79C073BA-28A0-C246-9815-F3151D7F01FF (p2, c1, k60).
+1756461544: Client auto-79C073BA-28A0-C246-9815-F3151D7F01FF disconnected.
+1756461545: mosquitto version 2.0.22 terminating
+1756461545: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756461562: mosquitto version 2.0.22 starting
+1756461562: Config loaded from /mosquitto/config/mosquitto.conf.
+1756461562: Opening ipv4 listen socket on port 1883.
+1756461562: Opening ipv6 listen socket on port 1883.
+1756461562: Opening websockets listen socket on port 9001.
+1756461562: mosquitto version 2.0.22 running
+1756461563: New connection from 172.22.0.7:41891 on port 1883.
+1756461563: New client connected from 172.22.0.7:41891 as auto-3A7781B9-7DB0-8018-0C8A-C8D4A2D36942 (p2, c1, k60).
+1756461563: New connection from 172.22.0.6:51275 on port 1883.
+1756461563: New client connected from 172.22.0.6:51275 as auto-16DCD4B1-749C-5A2C-2803-841B12F1DAC8 (p2, c1, k60).
+1756461578: Client auto-3A7781B9-7DB0-8018-0C8A-C8D4A2D36942 disconnected.
+1756461579: New connection from 172.22.0.7:51465 on port 1883.
+1756461579: New client connected from 172.22.0.7:51465 as auto-E6F9E5DC-AE3A-3B96-1593-BDC04689B72A (p2, c1, k60).
+1756461593: Client auto-E6F9E5DC-AE3A-3B96-1593-BDC04689B72A disconnected.
+1756461594: New connection from 172.22.0.7:42325 on port 1883.
+1756461594: New client connected from 172.22.0.7:42325 as auto-514B210B-F24B-59AB-1B76-9674C56FCFE4 (p2, c1, k60).
+1756461608: Client auto-514B210B-F24B-59AB-1B76-9674C56FCFE4 disconnected.
+1756461609: New connection from 172.22.0.7:59133 on port 1883.
+1756461609: New client connected from 172.22.0.7:59133 as auto-6EA61D0E-7A73-1535-0507-604C472506F4 (p2, c1, k60).
+1756461623: Client auto-6EA61D0E-7A73-1535-0507-604C472506F4 disconnected.
+1756461624: New connection from 172.22.0.7:32947 on port 1883.
+1756461624: New client connected from 172.22.0.7:32947 as auto-12E73C37-0502-0636-55D5-D498D52F0AD4 (p2, c1, k60).
+1756461638: Client auto-12E73C37-0502-0636-55D5-D498D52F0AD4 disconnected.
+1756462277: Client auto-16DCD4B1-749C-5A2C-2803-841B12F1DAC8 closed its connection.
+1756462278: mosquitto version 2.0.22 terminating
+1756462278: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756462280: mosquitto version 2.0.22 starting
+1756462280: Config loaded from /mosquitto/config/mosquitto.conf.
+1756462280: Opening ipv4 listen socket on port 1883.
+1756462280: Opening ipv6 listen socket on port 1883.
+1756462280: Opening websockets listen socket on port 9001.
+1756462280: mosquitto version 2.0.22 running
+1756462281: New connection from 172.22.0.6:44663 on port 1883.
+1756462281: New client connected from 172.22.0.6:44663 as auto-837EDF88-736B-6FD1-8B04-EB2B8C468D69 (p2, c1, k60).
+1756462281: New connection from 172.22.0.7:59035 on port 1883.
+1756462281: New client connected from 172.22.0.7:59035 as auto-6E57CD42-FCB1-6D55-4538-A1533C9FFE91 (p2, c1, k60).
+1756462295: Client auto-6E57CD42-FCB1-6D55-4538-A1533C9FFE91 disconnected.
+1756462296: New connection from 172.22.0.7:34655 on port 1883.
+1756462296: New client connected from 172.22.0.7:34655 as auto-B823896A-EC5B-7F02-452F-7F286719A48A (p2, c1, k60).
+1756462310: Client auto-B823896A-EC5B-7F02-452F-7F286719A48A disconnected.
+1756462311: New connection from 172.22.0.7:56591 on port 1883.
+1756462311: New client connected from 172.22.0.7:56591 as auto-16678B82-0035-185E-FC60-D9D8658536A3 (p2, c1, k60).
+1756462325: Client auto-16678B82-0035-185E-FC60-D9D8658536A3 disconnected.
+1756462326: New connection from 172.22.0.4:45621 on port 1883.
+1756462326: New client connected from 172.22.0.4:45621 as auto-2168556F-AE84-3BB8-354F-C766FDBC94C0 (p2, c1, k60).
+1756462341: Client auto-2168556F-AE84-3BB8-354F-C766FDBC94C0 disconnected.
+1756462348: Client auto-837EDF88-736B-6FD1-8B04-EB2B8C468D69 closed its connection.
+1756462349: mosquitto version 2.0.22 terminating
+1756462349: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756462375: mosquitto version 2.0.22 starting
+1756462375: Config loaded from /mosquitto/config/mosquitto.conf.
+1756462375: Opening ipv4 listen socket on port 1883.
+1756462375: Opening ipv6 listen socket on port 1883.
+1756462375: Opening websockets listen socket on port 9001.
+1756462375: mosquitto version 2.0.22 running
+1756462376: New connection from 172.22.0.6:39057 on port 1883.
+1756462376: New client connected from 172.22.0.6:39057 as auto-CEF20299-C4D1-3456-CA40-1F19316AF2BD (p2, c1, k60).
+1756462376: New connection from 172.22.0.5:44267 on port 1883.
+1756462376: New client connected from 172.22.0.5:44267 as auto-CDAAC1BF-781B-5454-6A10-71453DC96AB8 (p2, c1, k60).
+1756462391: Client auto-CEF20299-C4D1-3456-CA40-1F19316AF2BD disconnected.
+1756462391: New connection from 172.22.0.6:55741 on port 1883.
+1756462391: New client connected from 172.22.0.6:55741 as auto-198452F8-1D20-9E9E-C08C-973F2FE05709 (p2, c1, k60).
+1756462405: Client auto-198452F8-1D20-9E9E-C08C-973F2FE05709 disconnected.
+1756462406: New connection from 172.22.0.6:40061 on port 1883.
+1756462406: New client connected from 172.22.0.6:40061 as auto-0C71A0E6-5BF7-F408-6857-D5CB15AB16AF (p2, c1, k60).
+1756462420: Client auto-0C71A0E6-5BF7-F408-6857-D5CB15AB16AF disconnected.
+1756462421: New connection from 172.22.0.6:46801 on port 1883.
+1756462421: New client connected from 172.22.0.6:46801 as auto-EE52DB72-B854-8862-147F-769BA08364CF (p2, c1, k60).
+1756462435: Client auto-EE52DB72-B854-8862-147F-769BA08364CF disconnected.
+1756462436: New connection from 172.22.0.6:47917 on port 1883.
+1756462436: New client connected from 172.22.0.6:47917 as auto-2B624D16-5A9D-2AD0-A338-912659B17F99 (p2, c1, k60).
+1756462450: Client auto-2B624D16-5A9D-2AD0-A338-912659B17F99 disconnected.
+1756462451: New connection from 172.22.0.6:46253 on port 1883.
+1756462451: New client connected from 172.22.0.6:46253 as auto-2B9F3F4B-3BFB-4ADC-FB63-430BA07BEFE7 (p2, c1, k60).
+1756462463: Client auto-CDAAC1BF-781B-5454-6A10-71453DC96AB8 closed its connection.
+1756462465: Client auto-2B9F3F4B-3BFB-4ADC-FB63-430BA07BEFE7 disconnected.
+1756464176: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756465977: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756467778: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756469579: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756471372: mosquitto version 2.0.22 starting
+1756471372: Config loaded from /mosquitto/config/mosquitto.conf.
+1756471372: Opening ipv4 listen socket on port 1883.
+1756471372: Opening ipv6 listen socket on port 1883.
+1756471372: Opening websockets listen socket on port 9001.
+1756471372: mosquitto version 2.0.22 running
+1756471373: New connection from 172.22.0.5:47289 on port 1883.
+1756471373: New client connected from 172.22.0.5:47289 as auto-EE3447C5-E1AE-A366-C113-07DC80E912FB (p2, c1, k60).
+1756471373: New connection from 172.22.0.7:51673 on port 1883.
+1756471373: New client connected from 172.22.0.7:51673 as auto-0FE469E0-EA25-26E3-9FA9-80987DB6EC1B (p2, c1, k60).
+1756471387: Client auto-EE3447C5-E1AE-A366-C113-07DC80E912FB disconnected.
+1756471388: New connection from 172.22.0.5:38115 on port 1883.
+1756471388: New client connected from 172.22.0.5:38115 as auto-6C8B17F7-5673-94A8-87DD-C82A1C1CAF2F (p2, c1, k60).
+1756471402: Client auto-6C8B17F7-5673-94A8-87DD-C82A1C1CAF2F disconnected.
+1756471403: New connection from 172.22.0.5:44459 on port 1883.
+1756471403: New client connected from 172.22.0.5:44459 as auto-5065E14D-EC58-FC43-EF97-71BDB1A1943F (p2, c1, k60).
+1756471406: Client auto-0FE469E0-EA25-26E3-9FA9-80987DB6EC1B closed its connection.
+1756471414: Client auto-5065E14D-EC58-FC43-EF97-71BDB1A1943F closed its connection.
+1756473173: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756474750: mosquitto version 2.0.22 starting
+1756474750: Config loaded from /mosquitto/config/mosquitto.conf.
+1756474750: Opening ipv4 listen socket on port 1883.
+1756474750: Opening ipv6 listen socket on port 1883.
+1756474750: Opening websockets listen socket on port 9001.
+1756474750: mosquitto version 2.0.22 running
+1756474751: New connection from 172.22.0.5:49959 on port 1883.
+1756474751: New client connected from 172.22.0.5:49959 as auto-45687BA0-3278-9B27-9FCD-6C176BA623E4 (p2, c1, k60).
+1756474757: New connection from 172.22.0.7:54661 on port 1883.
+1756474757: New client connected from 172.22.0.7:54661 as auto-6D7FF48F-EE85-4BF7-83CC-D0F2C8BA991C (p2, c1, k60).
+1756474772: Client auto-6D7FF48F-EE85-4BF7-83CC-D0F2C8BA991C disconnected.
+1756474773: New connection from 172.22.0.7:44455 on port 1883.
+1756474773: New client connected from 172.22.0.7:44455 as auto-F402245B-4ED3-4AAD-DAD3-674BFE0154F4 (p2, c1, k60).
+1756474787: Client auto-F402245B-4ED3-4AAD-DAD3-674BFE0154F4 disconnected.
+1756474788: New connection from 172.22.0.7:59157 on port 1883.
+1756474788: New client connected from 172.22.0.7:59157 as auto-A4BC5DB5-1790-F750-F1E7-0990263B01F8 (p2, c1, k60).
+1756474789: Client auto-45687BA0-3278-9B27-9FCD-6C176BA623E4 closed its connection.
+1756474800: Client auto-A4BC5DB5-1790-F750-F1E7-0990263B01F8 closed its connection.
+1756475053: mosquitto version 2.0.22 terminating
+1756475053: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756475084: mosquitto version 2.0.22 starting
+1756475084: Config loaded from /mosquitto/config/mosquitto.conf.
+1756475084: Opening ipv4 listen socket on port 1883.
+1756475084: Opening ipv6 listen socket on port 1883.
+1756475084: Opening websockets listen socket on port 9001.
+1756475084: mosquitto version 2.0.22 running
+1756475084: New connection from 172.22.0.5:34159 on port 1883.
+1756475084: New client connected from 172.22.0.5:34159 as auto-FA8B55F4-5F7E-12EF-3CFC-DC522214F2C4 (p2, c1, k60).
+1756475084: New connection from 172.22.0.7:49079 on port 1883.
+1756475084: New client connected from 172.22.0.7:49079 as auto-6E9C3618-524F-CA48-DC2E-E8B5F0346BC1 (p2, c1, k60).
+1756475098: Client auto-FA8B55F4-5F7E-12EF-3CFC-DC522214F2C4 disconnected.
+1756475099: New connection from 172.22.0.5:40591 on port 1883.
+1756475099: New client connected from 172.22.0.5:40591 as auto-FAF570CB-CB95-C41C-DCD9-90DA583245EE (p2, c1, k60).
+1756475114: Client auto-FAF570CB-CB95-C41C-DCD9-90DA583245EE disconnected.
+1756475115: New connection from 172.22.0.5:34887 on port 1883.
+1756475115: New client connected from 172.22.0.5:34887 as auto-AB9F324F-4616-DEC1-754D-0453DC6DFE10 (p2, c1, k60).
+1756475129: Client auto-AB9F324F-4616-DEC1-754D-0453DC6DFE10 disconnected.
+1756475130: New connection from 172.22.0.5:57539 on port 1883.
+1756475130: New client connected from 172.22.0.5:57539 as auto-120FF74F-D812-71F7-7C33-DE09E1524F57 (p2, c1, k60).
+1756475144: Client auto-120FF74F-D812-71F7-7C33-DE09E1524F57 disconnected.
+1756475145: New connection from 172.22.0.5:54915 on port 1883.
+1756475145: New client connected from 172.22.0.5:54915 as auto-52D1AB0A-ACFE-A191-55B8-262AF6DCD52E (p2, c1, k60).
+1756475159: Client auto-52D1AB0A-ACFE-A191-55B8-262AF6DCD52E disconnected.
+1756475160: New connection from 172.22.0.5:46413 on port 1883.
+1756475160: New client connected from 172.22.0.5:46413 as auto-A17E5B75-B830-2B83-FDCB-53090C3D704D (p2, c1, k60).
+1756475174: Client auto-A17E5B75-B830-2B83-FDCB-53090C3D704D disconnected.
+1756475175: New connection from 172.22.0.5:46377 on port 1883.
+1756475175: New client connected from 172.22.0.5:46377 as auto-706EAD78-C053-0915-13B2-F81A6B92D758 (p2, c1, k60).
+1756475189: Client auto-706EAD78-C053-0915-13B2-F81A6B92D758 disconnected.
+1756475189: New connection from 172.22.0.5:53277 on port 1883.
+1756475189: New client connected from 172.22.0.5:53277 as auto-B4FFEEF8-E5B1-960F-384D-C42970CC95B1 (p2, c1, k60).
+1756475204: Client auto-B4FFEEF8-E5B1-960F-384D-C42970CC95B1 disconnected.
+1756475204: New connection from 172.22.0.5:47507 on port 1883.
+1756475204: New client connected from 172.22.0.5:47507 as auto-967695C2-BB05-B27B-686A-426BC3758E3D (p2, c1, k60).
+1756475219: Client auto-967695C2-BB05-B27B-686A-426BC3758E3D disconnected.
+1756475219: New connection from 172.22.0.5:43243 on port 1883.
+1756475219: New client connected from 172.22.0.5:43243 as auto-276D3874-8741-0BAF-B7A9-3970FE8F5C09 (p2, c1, k60).
+1756475233: Client auto-276D3874-8741-0BAF-B7A9-3970FE8F5C09 disconnected.
+1756475234: New connection from 172.22.0.5:56257 on port 1883.
+1756475234: New client connected from 172.22.0.5:56257 as auto-09CDA3CD-3CCA-44CB-9DC6-12D504133E5A (p2, c1, k60).
+1756475248: Client auto-09CDA3CD-3CCA-44CB-9DC6-12D504133E5A disconnected.
+1756475249: New connection from 172.22.0.5:59061 on port 1883.
+1756475249: New client connected from 172.22.0.5:59061 as auto-B85133CC-9116-6118-63DB-253B1871DE5E (p2, c1, k60).
+1756475263: Client auto-B85133CC-9116-6118-63DB-253B1871DE5E disconnected.
+1756475264: New connection from 172.22.0.5:59021 on port 1883.
+1756475264: New client connected from 172.22.0.5:59021 as auto-F3692272-D0CC-DD78-7D01-20B171CE5F7B (p2, c1, k60).
+1756475278: Client auto-F3692272-D0CC-DD78-7D01-20B171CE5F7B disconnected.
+1756475279: New connection from 172.22.0.5:37235 on port 1883.
+1756475279: New client connected from 172.22.0.5:37235 as auto-7095A30D-671D-2911-35DF-64E9E4F2F7CE (p2, c1, k60).
+1756475293: Client auto-7095A30D-671D-2911-35DF-64E9E4F2F7CE disconnected.
+1756475293: New connection from 172.22.0.5:48271 on port 1883.
+1756475293: New client connected from 172.22.0.5:48271 as auto-6E3FC486-7DB2-88C7-0E64-89B70D40BB03 (p2, c1, k60).
+1756475305: Client auto-6E9C3618-524F-CA48-DC2E-E8B5F0346BC1 closed its connection.
+1756475307: Client auto-6E3FC486-7DB2-88C7-0E64-89B70D40BB03 closed its connection.
+1756476884: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756478685: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756480486: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756482287: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756483099: New connection from 172.22.0.5:37329 on port 1883.
+1756483099: New client connected from 172.22.0.5:37329 as auto-6DF872D8-6EB9-7BF6-A9B3-D283305FE061 (p2, c1, k60).
+1756483103: New connection from 172.22.0.6:39035 on port 1883.
+1756483103: New client connected from 172.22.0.6:39035 as auto-9631D860-BFD2-8C2E-6D2E-FE2CD17FBF19 (p2, c1, k60).
+1756483117: Client auto-9631D860-BFD2-8C2E-6D2E-FE2CD17FBF19 disconnected.
+1756483117: New connection from 172.22.0.6:35581 on port 1883.
+1756483117: New client connected from 172.22.0.6:35581 as auto-85E283A4-FF69-23BC-A712-27899216CFB5 (p2, c1, k60).
+1756483125: Client auto-6DF872D8-6EB9-7BF6-A9B3-D283305FE061 closed its connection.
+1756483132: Client auto-85E283A4-FF69-23BC-A712-27899216CFB5 disconnected.
+1756484088: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756485889: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756486837: New connection from 172.22.0.5:49925 on port 1883.
+1756486837: New client connected from 172.22.0.5:49925 as auto-597E7077-EBC5-2BEE-5D45-A30D7F7C7189 (p2, c1, k60).
+1756486852: Client auto-597E7077-EBC5-2BEE-5D45-A30D7F7C7189 disconnected.
+1756486852: New connection from 172.22.0.5:47685 on port 1883.
+1756486852: New client connected from 172.22.0.5:47685 as auto-CB30B87A-2025-9130-0F0E-5971A82E6B81 (p2, c1, k60).
+1756486853: New connection from 172.22.0.6:45567 on port 1883.
+1756486853: New client connected from 172.22.0.6:45567 as auto-45158CAA-424C-C469-F1C1-8D77A0F86972 (p2, c1, k60).
+1756486867: Client auto-CB30B87A-2025-9130-0F0E-5971A82E6B81 disconnected.
+1756486867: New connection from 172.22.0.5:54647 on port 1883.
+1756486867: New client connected from 172.22.0.5:54647 as auto-71A82A89-DA7D-4679-E850-AE10297EA46B (p2, c1, k60).
+1756486881: Client auto-71A82A89-DA7D-4679-E850-AE10297EA46B disconnected.
+1756486882: New connection from 172.22.0.5:37979 on port 1883.
+1756486882: New client connected from 172.22.0.5:37979 as auto-DDDBB373-E40E-03E6-4181-70CC50830DC6 (p2, c1, k60).
+1756486893: Client auto-45158CAA-424C-C469-F1C1-8D77A0F86972 closed its connection.
+1756486896: Client auto-DDDBB373-E40E-03E6-4181-70CC50830DC6 disconnected.
+1756486897: New connection from 172.22.0.5:37005 on port 1883.
+1756486897: New client connected from 172.22.0.5:37005 as auto-5C2235A1-CA26-2D7B-8941-2B47D77ACA98 (p2, c1, k60).
+1756486911: Client auto-5C2235A1-CA26-2D7B-8941-2B47D77ACA98 disconnected.
+1756486912: New connection from 172.22.0.5:57709 on port 1883.
+1756486912: New client connected from 172.22.0.5:57709 as auto-AF49DFCF-BD44-A8AE-4B2F-9E353E25591B (p2, c1, k60).
+1756486926: Client auto-AF49DFCF-BD44-A8AE-4B2F-9E353E25591B disconnected.
+1756486927: New connection from 172.22.0.5:58565 on port 1883.
+1756486927: New client connected from 172.22.0.5:58565 as auto-829EADEE-C765-C25E-0486-C53590B42902 (p2, c1, k60).
+1756486941: Client auto-829EADEE-C765-C25E-0486-C53590B42902 disconnected.
+1756486942: New connection from 172.22.0.5:57179 on port 1883.
+1756486942: New client connected from 172.22.0.5:57179 as auto-3A8D0B51-4D9B-9CDE-2E78-73D38064FDD0 (p2, c1, k60).
+1756486956: Client auto-3A8D0B51-4D9B-9CDE-2E78-73D38064FDD0 disconnected.
+1756486956: New connection from 172.22.0.5:40967 on port 1883.
+1756486956: New client connected from 172.22.0.5:40967 as auto-32A6233B-118B-49D3-B474-5A084F52674C (p2, c1, k60).
+1756486971: Client auto-32A6233B-118B-49D3-B474-5A084F52674C disconnected.
+1756486971: New connection from 172.22.0.5:56881 on port 1883.
+1756486971: New client connected from 172.22.0.5:56881 as auto-997446D9-DD8F-5AE1-EF3C-C08349F49092 (p2, c1, k60).
+1756486986: Client auto-997446D9-DD8F-5AE1-EF3C-C08349F49092 disconnected.
+1756486986: New connection from 172.22.0.5:43989 on port 1883.
+1756486986: New client connected from 172.22.0.5:43989 as auto-FC58D905-77DD-63F4-2CF4-BC736B3B1A63 (p2, c1, k60).
+1756487000: Client auto-FC58D905-77DD-63F4-2CF4-BC736B3B1A63 disconnected.
+1756487001: New connection from 172.22.0.5:32863 on port 1883.
+1756487001: New client connected from 172.22.0.5:32863 as auto-DC0CAF48-9F65-2A6A-3066-10146CB46F16 (p2, c1, k60).
+1756487015: Client auto-DC0CAF48-9F65-2A6A-3066-10146CB46F16 disconnected.
+1756487016: New connection from 172.22.0.5:37745 on port 1883.
+1756487016: New client connected from 172.22.0.5:37745 as auto-E337C2F1-F5A0-C679-6311-D9CB3B0EDE25 (p2, c1, k60).
+1756487030: Client auto-E337C2F1-F5A0-C679-6311-D9CB3B0EDE25 disconnected.
+1756487113: New connection from 172.22.0.5:42781 on port 1883.
+1756487113: New client connected from 172.22.0.5:42781 as auto-5EC87FFF-B0F0-18BA-CAE8-ABC9569F70F8 (p2, c1, k60).
+1756487114: New connection from 172.22.0.6:50841 on port 1883.
+1756487114: New client connected from 172.22.0.6:50841 as auto-7B7F9FF7-D4B1-4DEF-65B6-0C43F4E0292B (p2, c1, k60).
+1756487129: Client auto-7B7F9FF7-D4B1-4DEF-65B6-0C43F4E0292B disconnected.
+1756487129: New connection from 172.22.0.6:52469 on port 1883.
+1756487129: New client connected from 172.22.0.6:52469 as auto-9F6CB61C-35A6-CE39-92BE-0F3BDA3BD57D (p2, c1, k60).
+1756487144: Client auto-9F6CB61C-35A6-CE39-92BE-0F3BDA3BD57D disconnected.
+1756487144: New connection from 172.22.0.6:51749 on port 1883.
+1756487144: New client connected from 172.22.0.6:51749 as auto-0BE360D6-4CA1-D4F4-17E1-35E1F36D193C (p2, c1, k60).
+1756487159: Client auto-0BE360D6-4CA1-D4F4-17E1-35E1F36D193C disconnected.
+1756487159: New connection from 172.22.0.6:51337 on port 1883.
+1756487159: New client connected from 172.22.0.6:51337 as auto-B189DBF1-CE4A-3FB3-FC61-2F818B34C486 (p2, c1, k60).
+1756487173: Client auto-B189DBF1-CE4A-3FB3-FC61-2F818B34C486 disconnected.
+1756487174: New connection from 172.22.0.6:36331 on port 1883.
+1756487174: New client connected from 172.22.0.6:36331 as auto-4E54B1A9-9E2A-6C74-63B6-D2AFF2C9EFBC (p2, c1, k60).
+1756487187: Client auto-4E54B1A9-9E2A-6C74-63B6-D2AFF2C9EFBC closed its connection.
+1756487232: New connection from 172.22.0.7:40775 on port 1883.
+1756487232: New client connected from 172.22.0.7:40775 as auto-ADEFAD3B-A76A-A6E1-2571-87C56D0F6A9D (p2, c1, k60).
+1756487246: Client auto-ADEFAD3B-A76A-A6E1-2571-87C56D0F6A9D disconnected.
+1756487247: New connection from 172.22.0.6:46117 on port 1883.
+1756487247: New client connected from 172.22.0.6:46117 as auto-6EEB8F42-CC15-A48A-7909-AC4D1E9543F9 (p2, c1, k60).
+1756487261: Client auto-6EEB8F42-CC15-A48A-7909-AC4D1E9543F9 disconnected.
+1756487262: New connection from 172.22.0.6:47167 on port 1883.
+1756487262: New client connected from 172.22.0.6:47167 as auto-80C81242-7CCE-7927-0DE3-96347AEBA271 (p2, c1, k60).
+1756487276: Client auto-80C81242-7CCE-7927-0DE3-96347AEBA271 disconnected.
+1756487277: New connection from 172.22.0.6:55929 on port 1883.
+1756487277: New client connected from 172.22.0.6:55929 as auto-B7FDA40C-C1A5-D05A-91D0-F464840BD67A (p2, c1, k60).
+1756487284: Client auto-5EC87FFF-B0F0-18BA-CAE8-ABC9569F70F8 closed its connection.
+1756487291: Client auto-B7FDA40C-C1A5-D05A-91D0-F464840BD67A disconnected.
+1756487292: New connection from 172.22.0.5:43943 on port 1883.
+1756487292: New client connected from 172.22.0.5:43943 as auto-CF3EA73C-75A0-71F5-C4F8-282CFA426DCC (p2, c1, k60).
+1756487306: Client auto-CF3EA73C-75A0-71F5-C4F8-282CFA426DCC disconnected.
+1756487307: New connection from 172.22.0.5:49305 on port 1883.
+1756487307: New client connected from 172.22.0.5:49305 as auto-E74E4D37-3097-5C4D-936A-937A46D3F686 (p2, c1, k60).
+1756487321: Client auto-E74E4D37-3097-5C4D-936A-937A46D3F686 disconnected.
+1756487322: New connection from 172.22.0.5:37045 on port 1883.
+1756487322: New client connected from 172.22.0.5:37045 as auto-06BFE7BE-BADB-D320-E7D7-455DCC170A96 (p2, c1, k60).
+1756487336: Client auto-06BFE7BE-BADB-D320-E7D7-455DCC170A96 disconnected.
+1756487337: New connection from 172.22.0.5:34227 on port 1883.
+1756487337: New client connected from 172.22.0.5:34227 as auto-E4A2CBA4-2495-1D2D-4F26-E3444DF717EB (p2, c1, k60).
+1756487342: New connection from 172.22.0.6:57131 on port 1883.
+1756487342: New client connected from 172.22.0.6:57131 as auto-AE7DFF5D-A936-2F16-FFB9-101F8123D608 (p2, c1, k60).
+1756487351: Client auto-E4A2CBA4-2495-1D2D-4F26-E3444DF717EB disconnected.
+1756487352: New connection from 172.22.0.5:33607 on port 1883.
+1756487352: New client connected from 172.22.0.5:33607 as auto-DD520C2C-E1F6-DDCC-AF37-7D4342E288E3 (p2, c1, k60).
+1756487366: Client auto-DD520C2C-E1F6-DDCC-AF37-7D4342E288E3 disconnected.
+1756487367: New connection from 172.22.0.5:43703 on port 1883.
+1756487367: New client connected from 172.22.0.5:43703 as auto-A4AE41A3-203F-E3CC-4E6D-68355A1C1ED9 (p2, c1, k60).
+1756487381: Client auto-A4AE41A3-203F-E3CC-4E6D-68355A1C1ED9 disconnected.
+1756487400: Client auto-AE7DFF5D-A936-2F16-FFB9-101F8123D608 closed its connection.
+1756487690: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756489491: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1756491292: Saving in-memory database to /mosquitto/data//mosquitto.db.

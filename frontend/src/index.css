@@ -1,0 +1,8 @@
+/* Import Tailwind v4 correctement */
+@import "tailwindcss/preflight"; /* remplace `@tailwind base` */
+@tailwind utilities;             /* remplace `@tailwind components` + `utilities` en un seul */
+
+:root {
+  --brand: 79 70 229; /* indigo-600 RGB */
+  --muted: #6b7280;
+}

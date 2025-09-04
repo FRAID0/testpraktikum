@@ -1,0 +1,76 @@
+version: "3.9"
+
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      SA_PASSWORD: "YourStrong!Pass123"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: test2-mosquitto-1
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+
+  backend:
+    build: ./backend
+    depends_on:
+      - db
+      - mosquitto
+    environment:
+      DB_HOST: db
+      DB_PORT: 1433
+      DB_NAME: SmartFactory
+      DB_USER: sa
+      DB_PASSWORD: YourStrong!Pass123
+      MQTT_BROKER: mosquitto
+      MQTT_PORT: 1883
+    ports:
+      - "8000:8000"
+
+  mqtt_publisher:
+    build: ./backend
+    depends_on:
+      - mosquitto
+    command: python app/mqtt_publisher.py --broker mosquitto --interval 2 --count 100
+    restart: always
+    environment:
+      MQTT_BROKER: mosquitto
+      MQTT_PORT: 1883
+
+  mqtt_consumer:
+    build: ./backend
+    depends_on:
+      - mosquitto
+      - db
+    command: python app/mqtt_consumer_to_db.py
+    environment:
+      MQTT_BROKER: mosquitto
+      MQTT_PORT: 1883
+      SQL_SERVER: db
+      SQL_PORT: 1433
+      SQL_DB: SmartFactory
+      SQL_USER: sa
+      SQL_PASSWORD: YourStrong!Pass123
+      SQL_CONN_TIMEOUT: 30
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3001:5173"
+    environment:
+      VITE_API_BASE: http://localhost:8000
+
+volumes:
+  mssql_data:
